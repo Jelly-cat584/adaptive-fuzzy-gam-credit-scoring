@@ -1,0 +1,36 @@
+﻿claim,reported,recomputed,source,pass
+runs.csv 行数,2625,2625,runs.csv,True
+唯一划分,125,125,runs.csv,True
+模型数,21,21,runs.csv,True
+错误行,0,0,runs.csv,True
+完整性审计,True,True,integrity.json,True
+校准记录行数,2310,2310,calibration_m1/runs.csv,True
+FS-FGAM 平均 F1,0.524445820147554,0.524445820147554,runs.csv,True
+FS-FGAM 平均 MCC,0.42214704985360274,0.42214704985360274,runs.csv,True
+F1 排名第一,FuzzySynergy,FuzzySynergy,runs.csv,True
+MCC@0.5 排名第一,FuzzySynergy,FuzzySynergy,runs.csv,True
+A-FGAM 未校准 ECE,0.15715,0.1571545061137448,full_125.csv,True
+A-FGAM Platt ECE,0.03272,0.0327220073425221,full_125.csv,True
+A-FGAM Platt Brier,0.10489,0.1048869732920496,full_125.csv,True
+A-FGAM Platt LogLoss,0.34358,0.343579676967781,full_125.csv,True
+ECE 降幅(%),79.2,79.17844791619359,full_125.csv,True
+AUC 校准前后不变,True,True,full_125.csv,True
+gmsc ECE 降幅(%),97.4,97.43478211572763,per_dataset.csv,True
+lending ECE 降幅(%),90.6,90.55805793461748,per_dataset.csv,True
+chinese ECE 降幅(%),83.7,83.65206607202677,per_dataset.csv,True
+default ECE 降幅(%),85.0,85.03003256146064,per_dataset.csv,True
+australian ECE 降幅(%),-7.5,-7.48684405996205,per_dataset.csv,True
+共同划分 A-FGAM ECE,0.03154,0.0315390736982447,matched_45.csv,True
+相对 RF 的 ECE 降幅(%),20.4,20.35767721109638,matched_45.csv,True
+相对 GBDT 的 ECE 降幅(%),21.5,21.524363127548895,matched_45.csv,True
+相对 LR 的 ECE 降幅(%),23.6,23.586589197032005,matched_45.csv,True
+chinese 最低 ECE 组合,0.02081,0.02081425371236454,calibration runs.csv,True
+default 最低 ECE 组合,0.01454,0.014539797246434939,calibration runs.csv,True
+结构：线性,88,88,arms/B_v3.pkl,True
+结构：K=3,34,34,arms/B_v3.pkl,True
+结构：K=5,3,3,arms/B_v3.pkl,True
+Default GAM-Logit,0.0405,0.04047382854940402,runs.csv,True
+Default B-Logit,0.0358,0.03575669843576353,runs.csv,True
+Default 保留比例(%),88.3,88.34523374065647,runs.csv,True
+Lending GAM-Logit,-0.0124,-0.012384944664747701,runs.csv,True
+校准复现最大偏差,1.7e-08,1.671299351690969e-08,calibrators.json + predictions,True

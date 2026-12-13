@@ -1,0 +1,80 @@
+{
+  "timestamp": "2026-12-11T23:29:34",
+  "arms": {
+    "A": {
+      "by_dataset": {
+        "australian": {
+          "ok": 25,
+          "expected": 25
+        },
+        "lending": {
+          "ok": 25,
+          "expected": 25
+        },
+        "chinese": {
+          "ok": 25,
+          "expected": 25
+        },
+        "default": {
+          "ok": 25,
+          "expected": 25
+        },
+        "gmsc": {
+          "ok": 25,
+          "expected": 25
+        }
+      },
+      "ok": 125,
+      "expected": 125,
+      "missing_count": 0,
+      "missing": []
+    },
+    "B": {
+      "by_dataset": {
+        "australian": {
+          "ok": 25,
+          "expected": 25
+        },
+        "lending": {
+          "ok": 25,
+          "expected": 25
+        },
+        "chinese": {
+          "ok": 25,
+          "expected": 25
+        },
+        "default": {
+          "ok": 25,
+          "expected": 25
+        },
+        "gmsc": {
+          "ok": 25,
+          "expected": 25
+        }
+      },
+      "ok": 125,
+      "expected": 125,
+      "missing_count": 0,
+      "missing": []
+    }
+  },
+  "code_sha256": {
+    "v3_lib.py": "ca762174cec1c160a99df75ee30b9e72770ac0ddad7c0fbb0c52e7db69e78275",
+    "field_dictionary_v3.py": "ca22db728a14e5f75d30a4a8b4e5eaf9d104447f5c319e35bc2069d16e79c955",
+    "run_arms_v3.py": "8d64d986bc20fb7320329f982943b8dff65f3506482f47a7abb83ab43875f8c4"
+  },
+  "source_files_fingerprinted": [
+    "v3_lib.py",
+    "field_dictionary_v3.py",
+    "run_arms_v3.py"
+  ],
+  "ablations_checkpoints": {
+    "k": 120,
+    "m": 120,
+    "M": 120,
+    "lam": 32,
+    "tauw": 28
+  },
+  "m0_snapshot": true,
+  "v3_ab_verification_pass": true
+}

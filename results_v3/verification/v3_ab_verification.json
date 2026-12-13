@@ -1,0 +1,260 @@
+{
+  "timestamp": "2026-12-11T23:27:05",
+  "pass": true,
+  "issues": [],
+  "checks": {
+    "field_dictionary_australian": {
+      "pass": true,
+      "detail": {
+        "nominal": [
+          "A1",
+          "A4",
+          "A5",
+          "A6",
+          "A8",
+          "A9",
+          "A11",
+          "A12"
+        ],
+        "source": "UCI Statlog Australian Credit Approval; data/australian.dat"
+      }
+    },
+    "field_dictionary_lending": {
+      "pass": true,
+      "detail": {
+        "nominal": [],
+        "source": "Lending Club 2007-2011 subset, paper_repo loan_data.csv"
+      }
+    },
+    "field_dictionary_chinese": {
+      "pass": true,
+      "detail": {
+        "nominal": [
+          "house_exist",
+          "censor_status",
+          "use",
+          "post_code",
+          "region",
+          "initial_list_status",
+          "app_type",
+          "title",
+          "f1"
+        ],
+        "source": "paper_repo Chinese_imputed.csv (upstream imputed, no codebook in repository)"
+      }
+    },
+    "field_dictionary_default": {
+      "pass": true,
+      "detail": {
+        "nominal": [
+          "SEX",
+          "EDUCATION",
+          "MARRIAGE"
+        ],
+        "source": "UCI Default of Credit Card Clients codebook"
+      }
+    },
+    "field_dictionary_gmsc": {
+      "pass": true,
+      "detail": {
+        "nominal": [],
+        "source": "Kaggle Give Me Some Credit; delinquency 96/98 are special codes documented by the competition"
+      }
+    },
+    "smote_categories_legal": {
+      "pass": true,
+      "detail": {
+        "n_sets": 4,
+        "categorical_idx": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          18,
+          19,
+          20,
+          23
+        ]
+      }
+    },
+    "v3a_category_kinds": {
+      "pass": true,
+      "detail": {
+        "positions": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          18,
+          19,
+          20,
+          22
+        ],
+        "kinds": [
+          "category",
+          "category",
+          "category",
+          "category",
+          "category",
+          "category",
+          "category",
+          "category",
+          "category"
+        ]
+      }
+    },
+    "v3a_unseen_category_zero_effect": {
+      "pass": true,
+      "detail": {
+        "feature": 4
+      }
+    },
+    "v3a_train_centered": {
+      "pass": true
+    },
+    "v3a_predict_finite": {
+      "pass": true
+    },
+    "v3a_no_cat_equals_fuzzygam": {
+      "pass": true,
+      "detail": {
+        "max_abs_diff": 0.0
+      }
+    },
+    "v3b_linear_endpoint_equals_fuzzylogit": {
+      "pass": true,
+      "detail": {
+        "max_abs_diff": 0.0
+      }
+    },
+    "v3b_orthogonal_to_linear": {
+      "pass": true,
+      "detail": {
+        "numeric_blocks": 19,
+        "orthogonal": 19
+      }
+    },
+    "v3b_rank_caps_respected": {
+      "pass": true,
+      "detail": {
+        "per_feature_cap": 27,
+        "total_rank": 90,
+        "total_cap": 530
+      }
+    },
+    "v3b_total_cap_within_epv": {
+      "pass": true,
+      "detail": {
+        "total_rank": 90,
+        "cap": 530,
+        "E": 5308
+      }
+    },
+    "v3b_nonlinear_shrinks": {
+      "pass": true,
+      "detail": {
+        "l1_at_lam_0.03": 39.34975659025343,
+        "l1_at_lam_30": 33.81280458280547
+      }
+    },
+    "v3b_rank_plans_valid": {
+      "pass": true,
+      "detail": {
+        "plans": [
+          [
+            "australian",
+            3,
+            true,
+            246,
+            8,
+            24,
+            3
+          ],
+          [
+            "australian",
+            5,
+            true,
+            246,
+            8,
+            24,
+            3
+          ],
+          [
+            "lending",
+            3,
+            true,
+            1226,
+            9,
+            122,
+            13
+          ],
+          [
+            "lending",
+            5,
+            true,
+            1226,
+            9,
+            122,
+            13
+          ],
+          [
+            "chinese",
+            3,
+            true,
+            1347,
+            21,
+            134,
+            6
+          ],
+          [
+            "chinese",
+            5,
+            true,
+            1347,
+            21,
+            134,
+            6
+          ],
+          [
+            "default",
+            3,
+            true,
+            5308,
+            19,
+            530,
+            27
+          ],
+          [
+            "default",
+            5,
+            true,
+            5308,
+            19,
+            530,
+            27
+          ]
+        ]
+      }
+    },
+    "v3b_selection_valid": {
+      "pass": true,
+      "detail": {
+        "kind": "linear",
+        "K": 0,
+        "lam": 1000000.0,
+        "total_rank": 0,
+        "selection": {
+          "best_val_auc": 0.8803056027164686,
+          "se": 0.05155045785749585,
+          "threshold": 0.8287551448589727,
+          "n_boot": 500,
+          "n_candidates": 29,
+          "eligible": 29
+        }
+      }
+    }
+  },
+  "elapsed_s": 136.9
+}

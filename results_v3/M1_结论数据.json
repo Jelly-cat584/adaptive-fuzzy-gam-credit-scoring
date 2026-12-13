@@ -1,0 +1,415 @@
+{
+  "per_dataset": {
+    "australian": {
+      "V3A": {
+        "n": 25,
+        "d_auc": -0.004691944916053577,
+        "d_mcc_tau": -0.004413398519842593
+      },
+      "V3B": {
+        "n": 25,
+        "d_auc": 0.0002051282051282044,
+        "d_mcc_tau": -0.000104579051212621
+      }
+    },
+    "lending": {
+      "V3A": {
+        "n": 25,
+        "d_auc": 0.0,
+        "d_mcc_tau": 0.0
+      },
+      "V3B": {
+        "n": 25,
+        "d_auc": 0.0,
+        "d_mcc_tau": 0.0
+      }
+    },
+    "chinese": {
+      "V3A": {
+        "n": 25,
+        "d_auc": 0.004778181369796557,
+        "d_mcc_tau": 0.007222201113732456
+      },
+      "V3B": {
+        "n": 25,
+        "d_auc": -0.00019717261904761863,
+        "d_mcc_tau": 0.0012653519933251433
+      }
+    },
+    "default": {
+      "V3A": {
+        "n": 25,
+        "d_auc": 0.0010599954418162483,
+        "d_mcc_tau": -0.0019106036041181462
+      },
+      "V3B": {
+        "n": 25,
+        "d_auc": 0.03575669843576353,
+        "d_mcc_tau": 0.005591884299401734
+      }
+    },
+    "gmsc": {
+      "V3A": {
+        "n": 25,
+        "d_auc": 0.0,
+        "d_mcc_tau": 0.0
+      },
+      "V3B": {
+        "n": 25,
+        "d_auc": 0.000934092770627184,
+        "d_mcc_tau": 0.0032175606663753255
+      }
+    }
+  },
+  "preview_check": {
+    "items": [
+      {
+        "dataset": "australian",
+        "preview_auc": -0.0045,
+        "final_auc": -0.0047,
+        "auc_abs_diff": 0.00020000000000000052,
+        "preview_mcc": -0.0035,
+        "final_mcc": -0.0044,
+        "mcc_abs_diff": 0.0009000000000000002
+      },
+      {
+        "dataset": "lending",
+        "preview_auc": 0.0,
+        "final_auc": 0.0,
+        "auc_abs_diff": 0.0,
+        "preview_mcc": 0.0,
+        "final_mcc": 0.0,
+        "mcc_abs_diff": 0.0
+      },
+      {
+        "dataset": "chinese",
+        "preview_auc": 0.0048,
+        "final_auc": 0.0048,
+        "auc_abs_diff": 0.0,
+        "preview_mcc": 0.0093,
+        "final_mcc": 0.0072,
+        "mcc_abs_diff": 0.0020999999999999994
+      },
+      {
+        "dataset": "default",
+        "preview_auc": 0.001,
+        "final_auc": 0.0011,
+        "auc_abs_diff": 0.00010000000000000005,
+        "preview_mcc": -0.0002,
+        "final_mcc": -0.0019,
+        "mcc_abs_diff": 0.0017
+      },
+      {
+        "dataset": "gmsc",
+        "preview_auc": 0.0,
+        "final_auc": 0.0,
+        "auc_abs_diff": 0.0,
+        "preview_mcc": 0.0,
+        "final_mcc": 0.0,
+        "mcc_abs_diff": 0.0
+      }
+    ],
+    "max_auc_abs_diff": 0.00020000000000000052,
+    "max_mcc_abs_diff": 0.0020999999999999994
+  },
+  "gates": {
+    "A_chinese_dAUC": 0.004778181369796557,
+    "A_lending_dAUC": 0.0,
+    "A_both_reach_0.002": false,
+    "A_chinese_reaches_0.002": true,
+    "B_lending_dAUC": 0.0,
+    "B_chinese_dAUC": -0.00019717261904761863,
+    "B_lending_ge_-0.005": true,
+    "B_chinese_ge_-0.005": true,
+    "default_GAM_minus_Logit": 0.04047382854940402,
+    "default_B_minus_Logit": 0.03575669843576353,
+    "default_retained_nonlinear_gain": 0.8834523374065648
+  },
+  "paired_tests": {
+    "V3A-FuzzyGAM/auc": {
+      "mean_diff": 0.00022924637911184487,
+      "ci_low": -0.0011582599875094052,
+      "ci_high": 0.0015487610923004872,
+      "p_raw": 0.42652824883677154,
+      "n_blocks": 25,
+      "pair": "V3A-FuzzyGAM",
+      "metric": "auc",
+      "unit": "dataset_fold",
+      "ci_unit": "dataset_fold_bootstrap",
+      "scope": "all_datasets",
+      "family": "m1_auc_primary",
+      "holm_applied": true,
+      "p_holm": 0.42652824883677154
+    },
+    "V3A-FuzzyGAM/mcc_tau": {
+      "mean_diff": 0.00017963979795435626,
+      "ci_low": -0.003114531767492543,
+      "ci_high": 0.003138650876987984,
+      "p_raw": 0.6909447568979337,
+      "n_blocks": 25,
+      "pair": "V3A-FuzzyGAM",
+      "metric": "mcc_tau",
+      "unit": "dataset_fold",
+      "ci_unit": "dataset_fold_bootstrap",
+      "scope": "all_datasets",
+      "family": "m1_mcc_tau_primary",
+      "holm_applied": true,
+      "p_holm": 0.6909447568979337
+    },
+    "V3B-FuzzyLogit/auc": {
+      "mean_diff": 0.007339749358494268,
+      "ci_low": 0.002888691886148924,
+      "ci_high": 0.01313626215823279,
+      "p_raw": 0.00764908205529392,
+      "n_blocks": 25,
+      "pair": "V3B-FuzzyLogit",
+      "metric": "auc",
+      "unit": "dataset_fold",
+      "ci_unit": "dataset_fold_bootstrap",
+      "scope": "all_datasets",
+      "family": "m1_auc_primary",
+      "holm_applied": true,
+      "p_holm": 0.01529816411058784
+    },
+    "V3B-FuzzyLogit/mcc_tau": {
+      "mean_diff": 0.0019940435815779065,
+      "ci_low": 0.0008344872001052073,
+      "ci_high": 0.0033237891509979643,
+      "p_raw": 0.004741768038406972,
+      "n_blocks": 25,
+      "pair": "V3B-FuzzyLogit",
+      "metric": "mcc_tau",
+      "unit": "dataset_fold",
+      "ci_unit": "dataset_fold_bootstrap",
+      "scope": "all_datasets",
+      "family": "m1_mcc_tau_primary",
+      "holm_applied": true,
+      "p_holm": 0.009483536076813945
+    }
+  },
+  "cross_dataset": [
+    {
+      "mean_diff": 0.00022924637911184492,
+      "ci_low": -0.0026031678612688848,
+      "ci_high": 0.0028669088218779186,
+      "n_datasets": 5,
+      "dataset_effects": {
+        "australian": -0.0046919449160535585,
+        "chinese": 0.0047781813697965305,
+        "default": 0.0010599954418162526,
+        "gmsc": 0.0,
+        "lending": 0.0
+      },
+      "leave_one_out": {
+        "australian": {
+          "mean_diff": 0.0014595442029031957,
+          "ci_low": 0.0,
+          "ci_high": 0.003583636027347398,
+          "n_datasets": 4
+        },
+        "chinese": {
+          "mean_diff": -0.0009079873685593265,
+          "ci_low": -0.0035189586870401687,
+          "ci_high": 0.0007949965813621895,
+          "n_datasets": 4
+        },
+        "default": {
+          "mean_diff": 2.155911343574299e-05,
+          "ci_low": -0.0035189586870401687,
+          "ci_high": 0.003583636027347398,
+          "n_datasets": 4
+        },
+        "gmsc": {
+          "mean_diff": 0.00028655797388980615,
+          "ci_low": -0.003253959826586106,
+          "ci_high": 0.0029357020963448263,
+          "n_datasets": 4
+        },
+        "lending": {
+          "mean_diff": 0.00028655797388980615,
+          "ci_low": -0.003253959826586106,
+          "ci_high": 0.003583636027347398,
+          "n_datasets": 4
+        }
+      },
+      "unit": "dataset",
+      "n_boot": 2000,
+      "pair": "V3A-FuzzyGAM",
+      "metric": "auc",
+      "family": "m1_auc_V3A_per_dataset_mean"
+    },
+    {
+      "mean_diff": 0.007339749358494267,
+      "ci_low": -3.7843406593394136e-05,
+      "ci_high": 0.021601403091774038,
+      "n_datasets": 5,
+      "dataset_effects": {
+        "australian": 0.00020512820512821328,
+        "chinese": -0.00019717261904759198,
+        "default": 0.035756698435763526,
+        "gmsc": 0.0009340927706271929,
+        "lending": 0.0
+      },
+      "leave_one_out": {
+        "australian": {
+          "mean_diff": 0.009123404646835781,
+          "ci_low": -9.858630952379599e-05,
+          "ci_high": 0.026817523826822644,
+          "n_datasets": 4
+        },
+        "chinese": {
+          "mean_diff": 0.009223979852879732,
+          "ci_low": 0.00010256410256410664,
+          "ci_high": 0.0268688058781047,
+          "n_datasets": 4
+        },
+        "default": {
+          "mean_diff": 0.00023551208917695353,
+          "ci_low": -9.858630952379599e-05,
+          "ci_high": 0.0007005695779703947,
+          "n_datasets": 4
+        },
+        "gmsc": {
+          "mean_diff": 0.008941163505461036,
+          "ci_low": -9.858630952379599e-05,
+          "ci_high": 0.026817523826822644,
+          "n_datasets": 4
+        },
+        "lending": {
+          "mean_diff": 0.009174686698117834,
+          "ci_low": 3.9777930403106455e-06,
+          "ci_high": 0.0268688058781047,
+          "n_datasets": 4
+        }
+      },
+      "unit": "dataset",
+      "n_boot": 2000,
+      "pair": "V3B-FuzzyLogit",
+      "metric": "auc",
+      "family": "m1_auc_V3B_per_dataset_mean"
+    },
+    {
+      "mean_diff": 0.00017963979795435626,
+      "ci_low": -0.0029117215704079122,
+      "ci_high": 0.003951199947415859,
+      "n_datasets": 5,
+      "dataset_effects": {
+        "australian": -0.004413398519842548,
+        "chinese": 0.0072222011137324845,
+        "default": -0.001910603604118155,
+        "gmsc": 0.0,
+        "lending": 0.0
+      },
+      "leave_one_out": {
+        "australian": {
+          "mean_diff": 0.0013278993774035824,
+          "ci_low": -0.0014329527030886163,
+          "ci_high": 0.005416650835299363,
+          "n_datasets": 4
+        },
+        "chinese": {
+          "mean_diff": -0.0015810005309901758,
+          "ci_low": -0.003310048889881911,
+          "ci_high": 0.0,
+          "n_datasets": 4
+        },
+        "default": {
+          "mean_diff": 0.0007022006484724841,
+          "ci_low": -0.003310048889881911,
+          "ci_high": 0.005416650835299363,
+          "n_datasets": 4
+        },
+        "gmsc": {
+          "mean_diff": 0.0002245497474429453,
+          "ci_low": -0.003310048889881911,
+          "ci_high": 0.005416650835299363,
+          "n_datasets": 4
+        },
+        "lending": {
+          "mean_diff": 0.0002245497474429453,
+          "ci_low": -0.003310048889881911,
+          "ci_high": 0.004938999934269824,
+          "n_datasets": 4
+        }
+      },
+      "unit": "dataset",
+      "n_boot": 2000,
+      "pair": "V3A-FuzzyGAM",
+      "metric": "mcc_tau",
+      "family": "m1_mcc_tau_V3A_per_dataset_mean"
+    },
+    {
+      "mean_diff": 0.001994043581577907,
+      "ci_low": 0.0002112387781799718,
+      "ci_high": 0.003998642712916099,
+      "n_datasets": 5,
+      "dataset_effects": {
+        "australian": -0.00010457905121263877,
+        "chinese": 0.0012653519933251366,
+        "default": 0.005591884299401728,
+        "gmsc": 0.0032175606663753077,
+        "lending": 0.0
+      },
+      "leave_one_out": {
+        "australian": {
+          "mean_diff": 0.0025186992397755433,
+          "ci_low": 0.0006326759966625683,
+          "ci_high": 0.00451025122288258,
+          "n_datasets": 4
+        },
+        "chinese": {
+          "mean_diff": 0.0021762164786410993,
+          "ci_low": -5.228952560631939e-05,
+          "ci_high": 0.004404722482888518,
+          "n_datasets": 4
+        },
+        "default": {
+          "mean_diff": 0.0010945834021219513,
+          "ci_low": -5.228952560631939e-05,
+          "ci_high": 0.002413170499781481,
+          "n_datasets": 4
+        },
+        "gmsc": {
+          "mean_diff": 0.0016881643103785564,
+          "ci_low": -5.228952560631939e-05,
+          "ci_high": 0.0041939132245512965,
+          "n_datasets": 4
+        },
+        "lending": {
+          "mean_diff": 0.0024925544769723836,
+          "ci_low": 0.0005803864710562489,
+          "ci_high": 0.00451025122288258,
+          "n_datasets": 4
+        }
+      },
+      "unit": "dataset",
+      "n_boot": 2000,
+      "pair": "V3B-FuzzyLogit",
+      "metric": "mcc_tau",
+      "family": "m1_mcc_tau_V3B_per_dataset_mean"
+    }
+  ],
+  "counts": {
+    "runs": 125,
+    "A_reused": 125,
+    "B_reused": 81,
+    "B_K3_refit_old_archived": 8,
+    "B_missing_at_snapshot": 36,
+    "B_total_new_or_refit": 44,
+    "A_total": 125,
+    "B_total": 125
+  },
+  "audit": {
+    "pass": true,
+    "issues": [],
+    "warnings": [
+      "missing curve V3A__australian__s0__f0",
+      "missing curve V3A__lending__s0__f0",
+      "missing curve V3A__chinese__s0__f0",
+      "missing curve V3A__default__s0__f0",
+      "missing curve V3A__gmsc__s0__f0",
+      "missing curve V3B__default__s0__f0"
+    ],
+    "checks": []
+  }
+}

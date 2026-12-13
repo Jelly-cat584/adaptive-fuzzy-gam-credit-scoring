@@ -1,0 +1,1795 @@
+{
+  "timestamp": "2026-12-11T17:11:47",
+  "old_code_sha256": {
+    "v3_lib.py": "2d2cdd0592a1934f797ef0fba1d2bb2b2c4a050f59f8f66587ea5d7461e0ffb4",
+    "field_dictionary_v3.py": "ca22db728a14e5f75d30a4a8b4e5eaf9d104447f5c319e35bc2069d16e79c955",
+    "run_arms_v3.py": "856dff7657cd207aff993ea7408f5791428a95b075d0e964a050e7b2e95d3770"
+  },
+  "tasks": {
+    "A/australian/s0/f0": {
+      "digest": "0b51a0c642d7bfa022b0ff6eca30b92b42af50319f6206d5ac44b33a8c677a0d",
+      "status": "ok"
+    },
+    "A/australian/s0/f1": {
+      "digest": "f90d43aa913c894e930a93660978a9adabc716c6d2d48f4ab50e93d877375a71",
+      "status": "ok"
+    },
+    "A/australian/s0/f2": {
+      "digest": "243fc40eba6cff0715b2de47494e1010fa2c9558e39c6401c787a5c2cc890f6a",
+      "status": "ok"
+    },
+    "A/australian/s0/f3": {
+      "digest": "983fe45c6216a2f2ad1ce47f4c45dfd02846c3067a4ce5c80d3c265387c0ed26",
+      "status": "ok"
+    },
+    "A/australian/s0/f4": {
+      "digest": "ad4a218bf5039dfa446a1cb7664ddc546038434bd898e91026d828bed777ccff",
+      "status": "ok"
+    },
+    "A/australian/s1/f0": {
+      "digest": "17b9db73156b70f8875f21dfa35bac8b7df70af529320ecca41b45d7b3a584e3",
+      "status": "ok"
+    },
+    "A/australian/s1/f1": {
+      "digest": "54ead81e5980a336bd160b54439d9b7f70adba4762ab6d48167e9c81501483b6",
+      "status": "ok"
+    },
+    "A/australian/s1/f2": {
+      "digest": "d3af7fe4144f3c200220d69404a54bfe5a237005ac6f686a4fc1fee07613ca62",
+      "status": "ok"
+    },
+    "A/australian/s1/f3": {
+      "digest": "cd80bdb5e208c8a18a6217343a46889f2cad1a5590b44f73beb1e57d0182b3d5",
+      "status": "ok"
+    },
+    "A/australian/s1/f4": {
+      "digest": "30ea0308bdab43632b4eaf22b230b0116dd5d5e2d2bdcefedafe1360cae2e6a4",
+      "status": "ok"
+    },
+    "A/australian/s2/f0": {
+      "digest": "cd9be10c20cda57ee2e5d09c297c81b791ebcd43a52327ec06c2b00b76458981",
+      "status": "ok"
+    },
+    "A/australian/s2/f1": {
+      "digest": "ac6c6fa523beec5cbab6b35f4c7b484eb286561887ca0c5bf2460f2c5aed2248",
+      "status": "ok"
+    },
+    "A/australian/s2/f2": {
+      "digest": "47cb1985b73bf489f570e17e8cae0402b5ec637bb3ec680bafc219615a2ce870",
+      "status": "ok"
+    },
+    "A/australian/s2/f3": {
+      "digest": "a8b56cbee0e125db697008a17cee935b5fb6d73beef27e2198802f3e2ed954ff",
+      "status": "ok"
+    },
+    "A/australian/s2/f4": {
+      "digest": "4f243ebffe55e9c21c0b3a78e458cef7ac4b860d918487f5512e69e554153f6f",
+      "status": "ok"
+    },
+    "A/australian/s3/f0": {
+      "digest": "85f052f6a3646403decb1b5975f2f56741286bf712e31217f7905c0247f6c3b7",
+      "status": "ok"
+    },
+    "A/australian/s3/f1": {
+      "digest": "317c949643250848b2ccdb38fd718619553d2342e6e1e7831d3422545e4b96d0",
+      "status": "ok"
+    },
+    "A/australian/s3/f2": {
+      "digest": "36a1e4e2aafe0743906be9a309bf6d61a77d0b5018ed6ed57c51e4b2b10b7d62",
+      "status": "ok"
+    },
+    "A/australian/s3/f3": {
+      "digest": "1eba73e6f27e447f538205201dec8e68ff5779219d89d29a6cd11344b595949a",
+      "status": "ok"
+    },
+    "A/australian/s3/f4": {
+      "digest": "a120928711db8c69371eb32e191b70cf01ad551015b5a72310d2cee2bd605601",
+      "status": "ok"
+    },
+    "A/australian/s4/f0": {
+      "digest": "70530f4c8de20bc3bcc80dc5eb9beb5ab49cf8ff152d97316b1ded5418a3ccbb",
+      "status": "ok"
+    },
+    "A/australian/s4/f1": {
+      "digest": "7ac82e9e2b0e7c9e2a442193a50c1bb4d00c34ad71cefc37b0e8ca81ad32dcd0",
+      "status": "ok"
+    },
+    "A/australian/s4/f2": {
+      "digest": "848345a737ca7a035d5f42debd93bc53cfb4e15ac24cf52264cde1858b41a2f3",
+      "status": "ok"
+    },
+    "A/australian/s4/f3": {
+      "digest": "92c4167f4fd563ee0ee5bce0addd3c4640e906c8f32ce0acdb2b4a5ecdfcf1aa",
+      "status": "ok"
+    },
+    "A/australian/s4/f4": {
+      "digest": "5ad96050c210934b6755e347a853ad940f46df6e2866316a2f226ac37a13933c",
+      "status": "ok"
+    },
+    "A/lending/s0/f0": {
+      "digest": "8e5137644b831ffe3c95f101e5f08d32b058ed07fec3eac0446b3a9b1badbbf0",
+      "status": "ok"
+    },
+    "A/lending/s0/f1": {
+      "digest": "d55642d69ade6af28b48633fb88ba41c3931ed640708980b3d1d531228ee4624",
+      "status": "ok"
+    },
+    "A/lending/s0/f2": {
+      "digest": "27f6bec6f7443bb478eb4738afc35f03cc32af6c3b3c52160b13ee269d520072",
+      "status": "ok"
+    },
+    "A/lending/s0/f3": {
+      "digest": "9d2db3b3f8d8439b8b477d47add08eafbd7e08fe41b170069e5c8e95b4b17e1d",
+      "status": "ok"
+    },
+    "A/lending/s0/f4": {
+      "digest": "d5c585aac34aaf923d5daf9e1c2564e3fc86af1059248dccb5f7cdff48956089",
+      "status": "ok"
+    },
+    "A/lending/s1/f0": {
+      "digest": "a48b4829c2bf13ca6d7669c3c837c3586cce346bd4301011705cb918ef6546f8",
+      "status": "ok"
+    },
+    "A/lending/s1/f1": {
+      "digest": "8df3d7407f958b081ab891c18ad8c273e1c28b98822e8378e84d55e5b500391b",
+      "status": "ok"
+    },
+    "A/lending/s1/f2": {
+      "digest": "d96c97495e16ac6ec3174e753f7f5d714a62cbd5337f2f36bfc5a4cd1133745c",
+      "status": "ok"
+    },
+    "A/lending/s1/f3": {
+      "digest": "cda73d34de7e417c23f8192e3f8508cea2b2d69481db3f3336d78caff79b43d8",
+      "status": "ok"
+    },
+    "A/lending/s1/f4": {
+      "digest": "9e3c70b85bcd3f3abc3c91a0b65ac286054042b08a441dfa2514cf908233776e",
+      "status": "ok"
+    },
+    "A/lending/s2/f0": {
+      "digest": "35d152d03b0d5b0ef045b6c27d1cc01b32217b836c2f441bb0f8881f9ff7ba46",
+      "status": "ok"
+    },
+    "A/lending/s2/f1": {
+      "digest": "64329a87b871dcefd5e20f9febd6e96e8389c9bafa1c6b1e2bafdf178cc14b78",
+      "status": "ok"
+    },
+    "A/lending/s2/f2": {
+      "digest": "172eba1541aa2d8046f35a14519c62cbca721d7a6f7fec2fd72ff6373b48496b",
+      "status": "ok"
+    },
+    "A/lending/s2/f3": {
+      "digest": "c90b6ed478bbe08f3a2f3d2c833837527ad5c3dc6e54aa5b7e45a08f3b65dd8f",
+      "status": "ok"
+    },
+    "A/lending/s2/f4": {
+      "digest": "938ac4997a1816a86d4afb901cd87a792d84b7bd61a6c67cb786e9fcd7b46a7b",
+      "status": "ok"
+    },
+    "A/lending/s3/f0": {
+      "digest": "36f9bc38a1c7eb6e573e140e5a8692107babf1a87a1fdc3e3bcb66cca8129500",
+      "status": "ok"
+    },
+    "A/lending/s3/f1": {
+      "digest": "0b66e7d3ee7366bbc92d1a4676ab33bfb20281bb7c3c5a6f27633ee322b9f148",
+      "status": "ok"
+    },
+    "A/lending/s3/f2": {
+      "digest": "b818edd5191c17750c3721cf27c1b506f49ff23347d362ef1bf05885dcd58d71",
+      "status": "ok"
+    },
+    "A/lending/s3/f3": {
+      "digest": "9c5d73a75ec9b3180cf9a25e34859db3504247343af5ee4403475e7a4dd0a812",
+      "status": "ok"
+    },
+    "A/lending/s3/f4": {
+      "digest": "18599dd40de6d160ee7774f86055364a16425bba82a8357d2ac8210d23addd85",
+      "status": "ok"
+    },
+    "A/lending/s4/f0": {
+      "digest": "d3946b1325deb6b16674435af517df2f9a1b2afd6d7207c8333f87c6baa5108b",
+      "status": "ok"
+    },
+    "A/lending/s4/f1": {
+      "digest": "6d5e82a8ad73be9ee67dedbae16948288abd1266e945c5100d111f874d0e8244",
+      "status": "ok"
+    },
+    "A/lending/s4/f2": {
+      "digest": "c055ec8476954012b03b9d852855fb528b313ce3bc58cbb70be9840dc1090e5c",
+      "status": "ok"
+    },
+    "A/lending/s4/f3": {
+      "digest": "7c672f74f2bea6ce69074bbf358461ba607312596afd78eda36daaf674329f52",
+      "status": "ok"
+    },
+    "A/lending/s4/f4": {
+      "digest": "e74f29ed4b647c4accb2e2c03a921ab0850544c179e5eca7a78e6c3d7458dc5e",
+      "status": "ok"
+    },
+    "A/chinese/s0/f0": {
+      "digest": "a6e413b4267f0cc1d3a56d371978ed9b2def60505628e1f8828e538c88c53380",
+      "status": "ok"
+    },
+    "A/chinese/s0/f1": {
+      "digest": "76e022f5ebe1f0f37b88e389702711f3b156e4cd94ca5ee06ff7d6969c223629",
+      "status": "ok"
+    },
+    "A/chinese/s0/f2": {
+      "digest": "59087c91492dd4d93950715587fe20bbabd902259a9006ea99e62839b3ab0b65",
+      "status": "ok"
+    },
+    "A/chinese/s0/f3": {
+      "digest": "59408f0782405e76b73d253a2e4e4579aa927a5b86d3a6ec0014f4965f58891f",
+      "status": "ok"
+    },
+    "A/chinese/s0/f4": {
+      "digest": "8c2ce041c1b872072924af557aca26f9491b6d4a2552bea52884cef041206a7e",
+      "status": "ok"
+    },
+    "A/chinese/s1/f0": {
+      "digest": "8f340eb8081343269e453a4a2e70047885bd92863f4751013a21d93e7f0bddaa",
+      "status": "ok"
+    },
+    "A/chinese/s1/f1": {
+      "digest": "3236b6237d19cf5e36ba65a427e27162c10aeff82cb262744fe15617bb5ca741",
+      "status": "ok"
+    },
+    "A/chinese/s1/f2": {
+      "digest": "981ccaf239c9546bba5458d628b04f7c1594c0b0feac528bfb1c8f3d198566fe",
+      "status": "ok"
+    },
+    "A/chinese/s1/f3": {
+      "digest": "3b33f8b7511d15ea209961e21e968beece83fce6b014d872acb2ce460aaf9e76",
+      "status": "ok"
+    },
+    "A/chinese/s1/f4": {
+      "digest": "8572ef060ce3ff7dc995f6081b7cbe6631ee0d435ff5bbc2996cbdc5dc05a958",
+      "status": "ok"
+    },
+    "A/chinese/s2/f0": {
+      "digest": "ce6c5ec353ffe51b389d89d53a4019f606112a988052c4be6e2884e9185fa722",
+      "status": "ok"
+    },
+    "A/chinese/s2/f1": {
+      "digest": "852206906452561169ec15d8e396987001cf14b9853a87d4bb5459f444866ea5",
+      "status": "ok"
+    },
+    "A/chinese/s2/f2": {
+      "digest": "37df129e9e3048fcb88d09177818376e1797cf330fdb8de4ab0b1d8ea990ab5e",
+      "status": "ok"
+    },
+    "A/chinese/s2/f3": {
+      "digest": "89fe0c214a03e2f7a8d4acee35b7c3e54a2c0a5d8e9781477a9e39f0accea942",
+      "status": "ok"
+    },
+    "A/chinese/s2/f4": {
+      "digest": "71d3949e04787d0e31815eeb19a3ad4707aeac2fa30c462eadaa10a59264e873",
+      "status": "ok"
+    },
+    "A/chinese/s3/f0": {
+      "digest": "c489f55a2a3245b5325d6270b1fdb7aaf59daf9c51fbd5fc7404a8c8be07580d",
+      "status": "ok"
+    },
+    "A/chinese/s3/f1": {
+      "digest": "f2e7e68ea75c389b3824283f676cc4ae57e1d41a072ffd793ab82fe4a5ba983b",
+      "status": "ok"
+    },
+    "A/chinese/s3/f2": {
+      "digest": "33997b31b6adb5fa917399b43c23e9ae6f0cd3d65c648a58a883a8d6e5903fb7",
+      "status": "ok"
+    },
+    "A/chinese/s3/f3": {
+      "digest": "18b30af2c991a3aedf97d2a39d3a8ab39046f6e47d56f09029f34e7173873daf",
+      "status": "ok"
+    },
+    "A/chinese/s3/f4": {
+      "digest": "34e1c728f361bc1e9678e3695746e7dafea8788a1278d8607727e1ca456e108c",
+      "status": "ok"
+    },
+    "A/chinese/s4/f0": {
+      "digest": "0d598ec74f55f15e599ee24a77acda1f87bf0a3697d72ec0c999f2ccfa8be046",
+      "status": "ok"
+    },
+    "A/chinese/s4/f1": {
+      "digest": "07e0d3467a92d217efe669830adf51916810520320f37a516d45ba69fa99d72c",
+      "status": "ok"
+    },
+    "A/chinese/s4/f2": {
+      "digest": "cc9b842a5639505c3df7cb7731ab92ec1d8496a1567e25c33eb006c18fa815f8",
+      "status": "ok"
+    },
+    "A/chinese/s4/f3": {
+      "digest": "790e88601272e7a3ba3b9e79a66c16432b0329f0edd6fe2889213a71f6bb889f",
+      "status": "ok"
+    },
+    "A/chinese/s4/f4": {
+      "digest": "3a11e5ba93d4a87a132507a89ff57276bc5b2e51a606b2153048c5b40b1fd7a7",
+      "status": "ok"
+    },
+    "A/default/s0/f0": {
+      "digest": "c39f274e9d0b705b9e8d1d9231d3e8bed5106e598c9c12284f74d1b31edac554",
+      "status": "ok"
+    },
+    "A/default/s0/f1": {
+      "digest": "f679766335140a0f2d35de973636afaca0fac5b1705bb959dcf50fd5aed4b3e4",
+      "status": "ok"
+    },
+    "A/default/s0/f2": {
+      "digest": "5a9f4fbdfa5d2eb30a2eb56f58081d483ebae50c3a64f60735b4e4f114351d35",
+      "status": "ok"
+    },
+    "A/default/s0/f3": {
+      "digest": "91b0300843cbef4e935368d8d8946afdc5f714fb65c3f81b9f42231f23e6ee57",
+      "status": "ok"
+    },
+    "A/default/s0/f4": {
+      "digest": "cfa5bf74176441ba5525ad80d30b42ddec5b6c38a7e8f4d6b08bef978b7ca703",
+      "status": "ok"
+    },
+    "A/default/s1/f0": {
+      "digest": "0b1e6a3204ea0d201e5779a38d9c01a49801db21ade9634fec907a7e21d76004",
+      "status": "ok"
+    },
+    "A/default/s1/f1": {
+      "digest": "2927b8a5456608d4d05b662ec43b079fb2b95fb6462f3080806150c3fe79cc90",
+      "status": "ok"
+    },
+    "A/default/s1/f2": {
+      "digest": "5e7b5ed1fd872a9f1dca9066d66967f3bbf1f39ffe1c5250dfc7988154d100d3",
+      "status": "ok"
+    },
+    "A/default/s1/f3": {
+      "digest": "f72e060be0e97142ab767a206d53cbe8a27df0c3f3d03ba69da15c08beb24800",
+      "status": "ok"
+    },
+    "A/default/s1/f4": {
+      "digest": "ac2777231d612686fd4745cf6866662c744983ed7fc1a2a14c33375fb8149575",
+      "status": "ok"
+    },
+    "A/default/s2/f0": {
+      "digest": "74f2dd17793f282afdac08c02555a86552bdff1e442718953d88970870c39971",
+      "status": "ok"
+    },
+    "A/default/s2/f1": {
+      "digest": "3398fab0ebc8e7f21e7eb7b29d6f64b118cd38110b3ae638a806391e442e7312",
+      "status": "ok"
+    },
+    "A/default/s2/f2": {
+      "digest": "9d52613c7e184cf64c63644cb89350fe093dbd0660a220c1596a673341e203b1",
+      "status": "ok"
+    },
+    "A/default/s2/f3": {
+      "digest": "988b2508ffc5ade23cd993e531345ea66b63b2f1045e1b127db0db1dd599d132",
+      "status": "ok"
+    },
+    "A/default/s2/f4": {
+      "digest": "3844229618d3abee7aff38bcf85272bfe0712f187507824cbc78e2f035498cff",
+      "status": "ok"
+    },
+    "A/default/s3/f0": {
+      "digest": "4db51ed100a9a9a6450a307720ac03b6df0d5fc7f7751305bc6b608f875c1d4d",
+      "status": "ok"
+    },
+    "A/default/s3/f1": {
+      "digest": "fc574e58206274184f608ecbf3ae6eab0bbd424e1dfe9f9dc8233343e82abfee",
+      "status": "ok"
+    },
+    "A/default/s3/f2": {
+      "digest": "b95a97506cb0f071d6d7fa0fc06a003866282594818d924d80c67de9bf05fd62",
+      "status": "ok"
+    },
+    "A/default/s3/f3": {
+      "digest": "2da1c8da81ac800e630ecab5ab55c83f5179960b9d86d6af1c29d53c826c5205",
+      "status": "ok"
+    },
+    "A/default/s3/f4": {
+      "digest": "bcf719906ad725e00dae16da8434bb6a60f17c455f4cb9da33a78ff5cb002c25",
+      "status": "ok"
+    },
+    "A/default/s4/f0": {
+      "digest": "58666bcbc951229cde13beeb6f6e01887ca0817dfa3e27b1ac095668cf05e788",
+      "status": "ok"
+    },
+    "A/default/s4/f1": {
+      "digest": "ae3f908453463f8e41972a35fb986777365db4059e666d895f9deb8fc53cb7df",
+      "status": "ok"
+    },
+    "A/default/s4/f2": {
+      "digest": "546aa84f68c11782d6b22986aab47a2d3cc37939c822ce2e2944ba3d3e816f9e",
+      "status": "ok"
+    },
+    "A/default/s4/f3": {
+      "digest": "f7abb0390f46353672c37b873b4bca4125bed6d5ae253bbd70a80830fb974142",
+      "status": "ok"
+    },
+    "A/default/s4/f4": {
+      "digest": "ad338eebf8999fda0f93acf8b7585bf3243bba160057aaec7e59c150a1cf9788",
+      "status": "ok"
+    },
+    "A/gmsc/s0/f0": {
+      "digest": "4330fc1fe6fcc57286aa14d3f802e8cb77c40ec917c93048aaffd8ef7747bc7d",
+      "status": "ok"
+    },
+    "A/gmsc/s0/f1": {
+      "digest": "06dda03df5e4e0384698860eb17582653db912aeeb1088ba68ff58556884281a",
+      "status": "ok"
+    },
+    "A/gmsc/s0/f2": {
+      "digest": "f45d433bb1e65a6973fdeb85bf79287461be29bb47ffe935da73dfcf4a4f8d9a",
+      "status": "ok"
+    },
+    "A/gmsc/s0/f3": {
+      "digest": "29d67131560f80dc96ceff6005fe3b00dde56cd4d147825341c32915d1d79ce4",
+      "status": "ok"
+    },
+    "A/gmsc/s0/f4": {
+      "digest": "7b3b12f08f6b553bd37f15dbf300b5817262ef89a17a66727870c02456cb5169",
+      "status": "ok"
+    },
+    "A/gmsc/s1/f0": {
+      "digest": "254a46bd2a76d773c2faa2dc81198702cb729ec43a161e3a274b1ecbbd715851",
+      "status": "ok"
+    },
+    "A/gmsc/s1/f1": {
+      "digest": "8c223f9ad2f5f0f0c9ef9aebfd881cf2dd8ea67eb0cad61700c056d27f31bea7",
+      "status": "ok"
+    },
+    "A/gmsc/s1/f2": {
+      "digest": "0e68f855105a74fd4dfbad863acf4ad742f1afea6438f8937851023773ec4db9",
+      "status": "ok"
+    },
+    "A/gmsc/s1/f3": {
+      "digest": "e287d9bddac3d1ab96014d3476fbc7fbf7a42e9ec1f0fb90411b079c818f13f9",
+      "status": "ok"
+    },
+    "A/gmsc/s1/f4": {
+      "digest": "ce708cca5949031a3ff024ee3ed08fb8455b1747dc9299020d90f0e7b0f9d6ef",
+      "status": "ok"
+    },
+    "A/gmsc/s2/f0": {
+      "digest": "05d53f3b130315e3041d08d47af4a44f5692672646c58eb30017c185ea8f5d63",
+      "status": "ok"
+    },
+    "A/gmsc/s2/f1": {
+      "digest": "4c52d4c74725b3b65b6fd7a6d20045e16c9d393bd055c584c0a5886f66853f55",
+      "status": "ok"
+    },
+    "A/gmsc/s2/f2": {
+      "digest": "26914e90d925f164c7e89b672a07623c88f94b00c06d42633973ce514ef1e5e7",
+      "status": "ok"
+    },
+    "A/gmsc/s2/f3": {
+      "digest": "aa55c05d85be7a85f672c85f8fe53380b79ab40b9f40fb452a0ca42e51ee5046",
+      "status": "ok"
+    },
+    "A/gmsc/s2/f4": {
+      "digest": "f4bb575302a4e0b745dad934152b16102955a46b31fc58a36bb26dbe7a5ad92e",
+      "status": "ok"
+    },
+    "A/gmsc/s3/f0": {
+      "digest": "552ea2174e1fa24eee35c7095f728a2c5da8dbdd6f5a1bf69bb45ba3801c3be1",
+      "status": "ok"
+    },
+    "A/gmsc/s3/f1": {
+      "digest": "4a25b7b7401c8c529d82a1f26b3373bc9391c69eee44166abf5c479947d153aa",
+      "status": "ok"
+    },
+    "A/gmsc/s3/f2": {
+      "digest": "613dc57dc3abefb5ddce23e9f90df310fa6e2b46fbb3d6ff406291bd92c7f4c6",
+      "status": "ok"
+    },
+    "A/gmsc/s3/f3": {
+      "digest": "e2ae1c5291ea72a0a534e9815c8ed1696d3a964e3371f4e513153d3a8d434392",
+      "status": "ok"
+    },
+    "A/gmsc/s3/f4": {
+      "digest": "72030d8b05c4f936511e3973e6e328dedf69ac6907e9ac562e0314dbe4fd81e8",
+      "status": "ok"
+    },
+    "A/gmsc/s4/f0": {
+      "digest": "52c24bd210c8b3996808cb7191b421af7af8c53dab59b523ee0e73ab51a33f81",
+      "status": "ok"
+    },
+    "A/gmsc/s4/f1": {
+      "digest": "4909ce9aa0ebf0fe98933728ac18afee9269fd670424b301ca24dea03df25e5a",
+      "status": "ok"
+    },
+    "A/gmsc/s4/f2": {
+      "digest": "46b75ff1bffe5c0f36a41cf5879902d1ac70763408ff92bc9b757e93aee3aa60",
+      "status": "ok"
+    },
+    "A/gmsc/s4/f3": {
+      "digest": "3c1d8dbf5d2ad940fe2e98a2a0b0cf07f45a83e3ddcd39a967d2de5bac5833de",
+      "status": "ok"
+    },
+    "A/gmsc/s4/f4": {
+      "digest": "5e84f3d17d41ed7b457b964c212c6c5dbcb0f35280bc805fa111066f10d4cba4",
+      "status": "ok"
+    },
+    "B/australian/s0/f0": {
+      "digest": "0ee0a4e235ee9089dcfcaee8ef7ac3749674c02066c32c5fd9bfcd484c767b4f",
+      "status": "ok"
+    },
+    "B/australian/s0/f1": {
+      "digest": "c078947daf80f93a6c236e1ab229990f95f2952cbb9715235e0392152d628963",
+      "status": "ok"
+    },
+    "B/australian/s0/f2": {
+      "digest": "cdc39ac0440649c42ccffcedebc5c5a85968ea49a9f34d43561e6669be1959ab",
+      "status": "ok"
+    },
+    "B/australian/s0/f3": {
+      "digest": "2dc0e654b8394c4275885d187e0b599021d886219734b2ce9b38d30092dba7ce",
+      "status": "ok"
+    },
+    "B/australian/s0/f4": {
+      "digest": "ada0cfc076c01518a77c6aeaadad2816e06d83d7ef5d6784a46f1f632ca01ca3",
+      "status": "ok"
+    },
+    "B/australian/s1/f0": {
+      "digest": "74267bfd76c6cd81ba49165f924f445148b8148de56ce5ec7d13db6be1cf3940",
+      "status": "ok"
+    },
+    "B/australian/s1/f1": {
+      "digest": "17b6c31e441e142144587b41debdfe074892e9995e056750cfe0c866225204a1",
+      "status": "ok"
+    },
+    "B/australian/s1/f2": {
+      "digest": "8d7d5d8b1db49b57364020add3a07446957bb556fa3aed8c362c26c53a9fd37f",
+      "status": "ok"
+    },
+    "B/australian/s1/f3": {
+      "digest": "0f3b72d6f681da55667e0c33d4435cdb8627c6a7a435cd56afb7fd376d3e0787",
+      "status": "ok"
+    },
+    "B/australian/s1/f4": {
+      "digest": "de000bd7c26a0fe269159235bddca95f5e30afe178a46a9a6105633eb49a5963",
+      "status": "ok"
+    },
+    "B/australian/s2/f0": {
+      "digest": "e6bfb67965d7c6bcdf5a05132127b9390f1c717059cc1bdc75bb346cc59d8dbf",
+      "status": "ok"
+    },
+    "B/australian/s2/f1": {
+      "digest": "1a803c097604ba5ba95afba5b32dfdc3f2f5a8573c6fc401025242c66f224213",
+      "status": "ok"
+    },
+    "B/australian/s2/f2": {
+      "digest": "50d2f21bcab8e502b206bdaf54e19e57dd529148f587a070565e2e30ed763921",
+      "status": "ok"
+    },
+    "B/australian/s2/f3": {
+      "digest": "55c46cc3b691c515a975580e975a503263c79a8a9bc5b09e8dc61fb6db3a63fe",
+      "status": "ok"
+    },
+    "B/australian/s2/f4": {
+      "digest": "8216d7c115519a2b2354410e2356165d29b129af324b7432608cba61b740d522",
+      "status": "ok"
+    },
+    "B/australian/s3/f0": {
+      "digest": "5fe924260c4eac91e0e1be24409b020fda855c535f292ab17537a3102da142c4",
+      "status": "ok"
+    },
+    "B/australian/s3/f1": {
+      "digest": "a97a24f7a5254f69dc399c870738369a94aae29f0179251f48511a86d5e37984",
+      "status": "ok"
+    },
+    "B/australian/s3/f2": {
+      "digest": "ece1ad40888153bf236d1049388da520cd19ee3d9adac9fe7f279052c8d50961",
+      "status": "ok"
+    },
+    "B/australian/s3/f3": {
+      "digest": "463a8aadbe175c3ee15fcdd4ca206aeb281e3d52ba8cdfd2832b291f90ff761f",
+      "status": "ok"
+    },
+    "B/australian/s3/f4": {
+      "digest": "63297566d910d8472cece068de6256e407b50869bad88ce5ba53cac701a5e30a",
+      "status": "ok"
+    },
+    "B/australian/s4/f0": {
+      "digest": "d6f67c5362aac909c5cf2a8acbc7a2d55753d8ffb44a1fe3a72ed5b5e7ecf97f",
+      "status": "ok"
+    },
+    "B/australian/s4/f1": {
+      "digest": "42e70e19c874ee8c8f6287c5c529bee725b19a59440306394d7107e652419f80",
+      "status": "ok"
+    },
+    "B/australian/s4/f2": {
+      "digest": "fbd53c2626e1afba64e8f0bc24baf6f7f3b4f494780fff5ff57f399c429c5713",
+      "status": "ok"
+    },
+    "B/australian/s4/f3": {
+      "digest": "3865eec1d7d0caeab544ebe751e2b93ee87b9f236fe088e21ec6c1fc97dc9acc",
+      "status": "ok"
+    },
+    "B/australian/s4/f4": {
+      "digest": "4919bb340130ab4252b939d305b4371b97e30b2e680fced2baff1fc893404446",
+      "status": "ok"
+    },
+    "B/lending/s0/f0": {
+      "digest": "89783cc1fd7fd3fd01acbe8b8d4e7402e4c95fa5bed8878bfaa8ab170ef2b197",
+      "status": "ok"
+    },
+    "B/lending/s0/f1": {
+      "digest": "86ff2a536b34df280ab6a0473bea15439084082fdd2e9f9acdf3dcdfac18eb67",
+      "status": "ok"
+    },
+    "B/lending/s0/f2": {
+      "digest": "32a52772761041e1f68baa02d562d15ab182f1b31911cc90c74846448680ceb5",
+      "status": "ok"
+    },
+    "B/lending/s0/f3": {
+      "digest": "56824a378a27440bbdd33c2d774d9f1817bdee562ebb1688d418236f3ae161b0",
+      "status": "ok"
+    },
+    "B/lending/s0/f4": {
+      "digest": "c2b23041058d69318b9fdd711f014c067109d768bbd4e6949641e4a73b2bcd71",
+      "status": "ok"
+    },
+    "B/lending/s1/f0": {
+      "digest": "dd31f0e6604340b5c0fbe2a38e1bb7389d7f4a622fe84032115bab8da1fedbde",
+      "status": "ok"
+    },
+    "B/lending/s1/f1": {
+      "digest": "692f2169f8c524e424492ca6c2186b7f7426fe8a4f48801fdb9ee6565c95bdf9",
+      "status": "ok"
+    },
+    "B/lending/s1/f2": {
+      "digest": "c2498975bf72a1c46004ef579e0d631cf5d5315f416cb6a40319d6c14e5e6551",
+      "status": "ok"
+    },
+    "B/lending/s1/f3": {
+      "digest": "be848f7689b680ee76c4146451e93d7951ff39c939e6399408da7905ba0bd19c",
+      "status": "ok"
+    },
+    "B/lending/s1/f4": {
+      "digest": "e2cdad286a9cf3c72098c4cc6d6e8d374ecc2ff367544f27c89c0baeb38a1cc3",
+      "status": "ok"
+    },
+    "B/lending/s2/f0": {
+      "digest": "41a2585761ffe38b57e5922eaeb7917464cd2027c9a65444e513c5150ccfa655",
+      "status": "ok"
+    },
+    "B/lending/s2/f1": {
+      "digest": "9e7ca85821612f36c356706d6fd522abc40144aff6d84bafb4f648f9eb592721",
+      "status": "ok"
+    },
+    "B/lending/s2/f2": {
+      "digest": "58af6d3e7962507f8a5e995cf60c8d8b0b740ccfadf49c31330d96dc61b971fa",
+      "status": "ok"
+    },
+    "B/lending/s2/f3": {
+      "digest": "b7525727b9e539f7312f0f54ef4eb9783a253b3ef25baa8de8d05d3b0b8b037e",
+      "status": "ok"
+    },
+    "B/lending/s2/f4": {
+      "digest": "4e4f47221e471c60f54bf319a577d6278e9ec3917df104443276e8a7656d099c",
+      "status": "ok"
+    },
+    "B/lending/s3/f0": {
+      "digest": "46eafd76070bd1ea18e4c6372c196c1f0e21ae387866e8a1bb085ae821b37635",
+      "status": "ok"
+    },
+    "B/lending/s3/f1": {
+      "digest": "2919ccf73adef3c8b64a05b4ef11e10c59a5400ad5140729b15529d5db4fc0fe",
+      "status": "ok"
+    },
+    "B/lending/s3/f2": {
+      "digest": "afc815e1d15b7cf389782d7f15f6a27bfc7f4b7206c6ac0e707e57b6dbdb9956",
+      "status": "ok"
+    },
+    "B/lending/s3/f3": {
+      "digest": "a0433ce5dd6be489d14359052b84b7e9fb8519404fc0ee896b5fff3ffb941160",
+      "status": "ok"
+    },
+    "B/lending/s3/f4": {
+      "digest": "7a253f664b4884af8cded36a315cce884141e1bd0717174905cff28820fe2ae5",
+      "status": "ok"
+    },
+    "B/lending/s4/f0": {
+      "digest": "80993129f84cf8859068b7db17ff173263822378c26ca7aec77cadd6a4dd55bd",
+      "status": "ok"
+    },
+    "B/lending/s4/f1": {
+      "digest": "830c7b15304196b76b537985d9d4ef97db666b3fc34c51f2007fa6750a96e158",
+      "status": "ok"
+    },
+    "B/lending/s4/f2": {
+      "digest": "75df52df600a0b62705411239599e9229550e3f6d49a8072b95b990238340e97",
+      "status": "ok"
+    },
+    "B/lending/s4/f3": {
+      "digest": "080ab183a12074101477aadcf0c0002861711730d827bc88375dce51a402d1aa",
+      "status": "ok"
+    },
+    "B/lending/s4/f4": {
+      "digest": "a696bcd2090fbff44dc83148e3c7f838162200c4a6d6bf7139e43b524f902d50",
+      "status": "ok"
+    },
+    "B/chinese/s0/f0": {
+      "digest": "dc74d27b993b34ad9f85d65e068aa1bcc94f7880b9ae3b42b46903575348127d",
+      "status": "ok"
+    },
+    "B/chinese/s0/f1": {
+      "digest": "2a3620df4ec8396a8cc799c2af7cce88946f27626485844751f18872706931ce",
+      "status": "ok"
+    },
+    "B/chinese/s0/f2": {
+      "digest": "0bc552c13a67129d8045a095607856015e4cf3393229f575248892c86a7f9eca",
+      "status": "ok"
+    },
+    "B/chinese/s0/f3": {
+      "digest": "9802cb75e3bbcd04f3604b4838d7348c9ce2387caca8862b1691299d5398881b",
+      "status": "ok"
+    },
+    "B/chinese/s0/f4": {
+      "digest": "7a828fdc956f1eefc87a957271604243a668a36cdec1eebe98ed4751a88c3457",
+      "status": "ok"
+    },
+    "B/chinese/s1/f0": {
+      "digest": "06f77cea572a747804737b3eeb2878748357894ec7a414b018d73963c367288d",
+      "status": "ok"
+    },
+    "B/chinese/s1/f1": {
+      "digest": "a4883b19652cff060fc24e20f976623b9da2418bd15e85cec081768323ced19a",
+      "status": "ok"
+    },
+    "B/chinese/s1/f2": {
+      "digest": "793956f16837b919d24d0e40d0cca8b5571e9e86937bda4b7dd4b51fe692068b",
+      "status": "ok"
+    },
+    "B/chinese/s1/f3": {
+      "digest": "37bbcb17b30566637bbc01bc13092068757ca5a0291384d155b1dc1791a862ce",
+      "status": "ok"
+    },
+    "B/chinese/s1/f4": {
+      "digest": "3a90d703542d0d0a27853e0ef52eb7482c9cdab2d8ccc4da450916d50691f0f1",
+      "status": "ok"
+    },
+    "B/chinese/s2/f0": {
+      "digest": "a1ba6d43579ee60053eddbca7824993ddfcca7d86a5fbed9ffec11bf532c1133",
+      "status": "ok"
+    },
+    "B/chinese/s2/f1": {
+      "digest": "ea2a177c92116f8e0e3ec044dbaab2a9cfe1a2881fa92503aa0a90f13f003781",
+      "status": "ok"
+    },
+    "B/chinese/s2/f2": {
+      "digest": "01a62e689ebe2187756d0e8e6cb8ea109d719b983e1b39350a2d939b00c85636",
+      "status": "ok"
+    },
+    "B/chinese/s2/f3": {
+      "digest": "390ee9561ad1e792879654b116766242cc612e8779d1865ed69817d569bec804",
+      "status": "ok"
+    },
+    "B/chinese/s2/f4": {
+      "digest": "e684253b1ea4db46137d7fb68d97d594f0fdfef5f49b4d87f6ae231854b6f3c8",
+      "status": "ok"
+    },
+    "B/chinese/s3/f0": {
+      "digest": "86f0ff33ea737fb953f249039cfd2ea0f86b5b04fd17695dcbf09b91aca6d568",
+      "status": "ok"
+    },
+    "B/chinese/s3/f1": {
+      "digest": "9da7c95b25857f22395bb2ee236a62fb6ff1f6d54f63ea6e8a08adeae33ddd35",
+      "status": "ok"
+    },
+    "B/chinese/s3/f2": {
+      "digest": "3cf4676b4d571913e4ca3153735d51f8ad159bd5d7f1df608a4b93347187de16",
+      "status": "ok"
+    },
+    "B/chinese/s3/f3": {
+      "digest": "977125818bcc8d65e323626a581ac49f0fcddea9a518eb5b35b941932bf56da2",
+      "status": "ok"
+    },
+    "B/chinese/s3/f4": {
+      "digest": "d59fbc6c9fec2a0dfdb7af9ec9ad92d8765bafaf35e8547da935b34efd32abc5",
+      "status": "ok"
+    },
+    "B/chinese/s4/f0": {
+      "digest": "e660749dad28e7032123f9b5fa9a236dec4c26e15d806a0057f9d02ab9f4e3d6",
+      "status": "ok"
+    },
+    "B/chinese/s4/f1": {
+      "digest": "6aac339a80738d27b4cf3960a34b20caed2d405e2a8336f860fbde1883d7fa5a",
+      "status": "ok"
+    },
+    "B/chinese/s4/f2": {
+      "digest": "15c19a92a3b27af719ac571e4ec43a49dab09fcc533e7b8def081af2c91713a6",
+      "status": "ok"
+    },
+    "B/chinese/s4/f3": {
+      "digest": "eca442600a5258aef5c3f49c052f159b099e37b7bc039004373680a8ec6133c6",
+      "status": "ok"
+    },
+    "B/chinese/s4/f4": {
+      "digest": "6a00e7dcd720c0cf673c6472aa52369f05a92a2ba91351241eb5984f37b81fe1",
+      "status": "ok"
+    },
+    "B/default/s0/f0": {
+      "digest": "eb104ac3fb4f91404dcf09f082be00e16dfefe1d7abfc0cd2ad4ecbf0c095e54",
+      "status": "ok"
+    },
+    "B/default/s0/f1": {
+      "digest": "7a322506e9037900a4cde5c328ac0581bad9509c13f2cce345d83f8b706c5bda",
+      "status": "ok"
+    },
+    "B/default/s0/f2": {
+      "digest": "fcf4e5d23272110b66eebdd44be20ff517630e8e314459bcae9564010d5640f7",
+      "status": "ok"
+    },
+    "B/default/s0/f3": {
+      "digest": "b7e351be7ce5de7973ba86503b77b6f294a7467fb392af6a13cf215c82992d31",
+      "status": "ok"
+    },
+    "B/default/s0/f4": {
+      "digest": "7d0afc2c22f865aa1ebbb7e09c3a93a3dc2e0e5811170018fd3f3399b341d05f",
+      "status": "ok"
+    },
+    "B/default/s1/f0": {
+      "digest": "420a4a309c6e293500071e4b2a2a84fe0d0b3d6c62f4225a193c138d1fd6a64f",
+      "status": "ok"
+    },
+    "B/default/s1/f1": {
+      "digest": "bffff7aeaf0e981618e70d9f71f6235fae8cf0b871347ab526920082648c1328",
+      "status": "ok"
+    },
+    "B/default/s1/f2": {
+      "digest": "b391fe77bcc1fcac8c3e3ba16257ec09b8ffd037a4bb99434ae1d4c944a97d81",
+      "status": "ok"
+    },
+    "B/default/s1/f3": {
+      "digest": "2bf16c36749304abdc62116e44e30ed6b5e2ea2e179fd22a7361f2966f442355",
+      "status": "missing"
+    },
+    "B/default/s1/f4": {
+      "digest": "87b736b044f437c821ea89a19237c197255fec89ad4cfc3b860723d522a8d533",
+      "status": "missing"
+    },
+    "B/default/s2/f0": {
+      "digest": "3ca211ba5d8fd58e7b46ad2a921e44094ff16e2b9f7daa546f9b28fee470233a",
+      "status": "missing"
+    },
+    "B/default/s2/f1": {
+      "digest": "bf57aab75da9b3628b1a1832a864bc8eb6a24dc602b666fe2d37e623917df64c",
+      "status": "missing"
+    },
+    "B/default/s2/f2": {
+      "digest": "bf318e59ae926605da0d74523e1bcd6c3e919ea3d1633a5011bbab0a332ba1f2",
+      "status": "missing"
+    },
+    "B/default/s2/f3": {
+      "digest": "d5a2d8d4b7354f1171454ed25ca87abb9d29c5075f6ec8963f482c513f652947",
+      "status": "missing"
+    },
+    "B/default/s2/f4": {
+      "digest": "86f189583d3c788d6e2f7cfd6efcc477e7f867efa8d2fa8fd938e7facf0edf7b",
+      "status": "missing"
+    },
+    "B/default/s3/f0": {
+      "digest": "6c93154781e50e93938a4d1b9a4001a269bcb5ef641fca8c0089e30c29abb41c",
+      "status": "missing"
+    },
+    "B/default/s3/f1": {
+      "digest": "2ed5f0979b3d3931d4081d14920c5165b74a43b22795d02c1aa051e9b2df9361",
+      "status": "missing"
+    },
+    "B/default/s3/f2": {
+      "digest": "a8f07e0210263a6c5f710cd3be44c675eb21290ecba0220237bdf9066ced17d0",
+      "status": "missing"
+    },
+    "B/default/s3/f3": {
+      "digest": "414251003ed70a65fa517c25adff5e56c4d5bd232acdf8ec747d8edae807b346",
+      "status": "missing"
+    },
+    "B/default/s3/f4": {
+      "digest": "8a7c56b593332197dec6c9e24dbe865308cf0da62b7ae8acfac1de2639a3eccb",
+      "status": "missing"
+    },
+    "B/default/s4/f0": {
+      "digest": "d22fdb5e562253b6ab15f6dc83846040cf040c8bfd27eae204b8d7b04e04d958",
+      "status": "missing"
+    },
+    "B/default/s4/f1": {
+      "digest": "1ad4c7516a12d9cb23af871b08e070055e86ac541dda0ac89764a48681f0581c",
+      "status": "missing"
+    },
+    "B/default/s4/f2": {
+      "digest": "dc6c189ebd84ee2ff15bebe5106bf138c2228df22e24c50a508934e9234dcad6",
+      "status": "missing"
+    },
+    "B/default/s4/f3": {
+      "digest": "34ecad3e028c5a8a8ec26d3353e8737a34e1c9e8bfcfd5385130dc890de4a5dc",
+      "status": "missing"
+    },
+    "B/default/s4/f4": {
+      "digest": "b87eff8f2b2dc619d7d6acacd53975927f5769cd7c6c5b2b18814c3c6f0de312",
+      "status": "missing"
+    },
+    "B/gmsc/s0/f0": {
+      "digest": "45fd69eadd6fed2738f91805faceecf17dd5b32cb8a4836ffb1299de583208cf",
+      "status": "ok"
+    },
+    "B/gmsc/s0/f1": {
+      "digest": "0e19bb95e2679a6eed1ee67276b73863ac863aa9b6ae92fa7da16b824e32b16b",
+      "status": "missing"
+    },
+    "B/gmsc/s0/f2": {
+      "digest": "044ca94bcb10f78505a65e8800735d1526da20517245dea71023f4990f7c6afc",
+      "status": "ok"
+    },
+    "B/gmsc/s0/f3": {
+      "digest": "532ab74c8812029de1fb0e9587958111dc9306a7b091a7158b756ecd48087cb8",
+      "status": "ok"
+    },
+    "B/gmsc/s0/f4": {
+      "digest": "442e81f478a9b0cdcca896e4731cb59ff159b66ac572144233fc8912f6b19a88",
+      "status": "ok"
+    },
+    "B/gmsc/s1/f0": {
+      "digest": "6e6494f62d20b5bf14ccafad73a8212956d5faf483e533e7f72772c1f8af647d",
+      "status": "missing"
+    },
+    "B/gmsc/s1/f1": {
+      "digest": "3f795ba6a5f271a8bf57be6eaca3aed722a4aeb1b7686fc5bc50cceea845ea9b",
+      "status": "ok"
+    },
+    "B/gmsc/s1/f2": {
+      "digest": "9e2d7ca63f4edc39185784a44d24ee776a47c6f32c400661e68554f8ad5ffa9f",
+      "status": "ok"
+    },
+    "B/gmsc/s1/f3": {
+      "digest": "97c13d9bc49c5c0e2c74f6ed8b12f0c8c996ab6d5aa6e8d09673115adab9103c",
+      "status": "missing"
+    },
+    "B/gmsc/s1/f4": {
+      "digest": "dcd17bcdbf2f6bf6f04296853f07e4faf6228d1eef287ac057a0883d4749bc19",
+      "status": "missing"
+    },
+    "B/gmsc/s2/f0": {
+      "digest": "ecc0dc8f2efc9092a48d1c217c3cffe8778fcc242154f248f8f4f27b3d796110",
+      "status": "missing"
+    },
+    "B/gmsc/s2/f1": {
+      "digest": "ef91897b6e7c51258b5e7dd8737d6d0a17d83c7f37df77feec0386b5c18960d2",
+      "status": "missing"
+    },
+    "B/gmsc/s2/f2": {
+      "digest": "d5334d579953bd3c5c3892b625a70506066cf4d2dc6c66ffcbf927e4cde24d3d",
+      "status": "missing"
+    },
+    "B/gmsc/s2/f3": {
+      "digest": "54a63efb2b5084203c2ab176969ce3b6dc05008953ccf01b17db61f97e08ee60",
+      "status": "missing"
+    },
+    "B/gmsc/s2/f4": {
+      "digest": "2e356314e198a13453648118748c2339a52df07e3c489bdf1d7e101b6cc55856",
+      "status": "missing"
+    },
+    "B/gmsc/s3/f0": {
+      "digest": "fa402aeb3f669b44fe197a9528a4b03668a3fa453998bed5c717864179c78906",
+      "status": "missing"
+    },
+    "B/gmsc/s3/f1": {
+      "digest": "0ba272a7cf6ea05c9db87462bc72d547e2015b4c5857572a81720e7a4bde7b7f",
+      "status": "missing"
+    },
+    "B/gmsc/s3/f2": {
+      "digest": "879982f336390986090eb43da981fb41b08aee84d9fc9363631845aa5890cfc1",
+      "status": "missing"
+    },
+    "B/gmsc/s3/f3": {
+      "digest": "95cf3b67b784d94ba9771a1edbab1ab940a9ca2753370d53c052c908f9133cbe",
+      "status": "missing"
+    },
+    "B/gmsc/s3/f4": {
+      "digest": "783dac10c92d36b40f7d2c9816e82fbc611853ed61884f19adff65bef822022b",
+      "status": "missing"
+    },
+    "B/gmsc/s4/f0": {
+      "digest": "de42381c1c95eb8ea82a39094a5962169f2830f579252686d1d86b93b60949ed",
+      "status": "missing"
+    },
+    "B/gmsc/s4/f1": {
+      "digest": "ccd60624dc96281a6d4d55d0d2430e4416487a1a226b69fd990d37e2f474d28b",
+      "status": "missing"
+    },
+    "B/gmsc/s4/f2": {
+      "digest": "c9dcf1258eb64f588a71dd50de780832e759a6d8f583d26fb086e44fd4e1cb67",
+      "status": "missing"
+    },
+    "B/gmsc/s4/f3": {
+      "digest": "72dfc76a04208bf20b28b33bad8e2a5e4d7edd9fa5bf6704f3f3e6ec1f19bd51",
+      "status": "missing"
+    },
+    "B/gmsc/s4/f4": {
+      "digest": "52104f1df27a0e4b0afe9a3f3467de34dad1269675db51372a7d7465ff6b4499",
+      "status": "missing"
+    }
+  },
+  "b_configs": [
+    {
+      "key": "B/australian/s0/f0",
+      "kind": "linear",
+      "K": 0,
+      "lam": 1000000.0,
+      "total_rank": 0,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\australian__s0__f0.pkl"
+    },
+    {
+      "key": "B/australian/s0/f1",
+      "kind": "linear",
+      "K": 0,
+      "lam": 1000000.0,
+      "total_rank": 0,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\australian__s0__f1.pkl"
+    },
+    {
+      "key": "B/australian/s0/f2",
+      "kind": "gam",
+      "K": 3,
+      "lam": 30.0,
+      "total_rank": 11,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\australian__s0__f2.pkl"
+    },
+    {
+      "key": "B/australian/s0/f3",
+      "kind": "linear",
+      "K": 0,
+      "lam": 1000000.0,
+      "total_rank": 0,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\australian__s0__f3.pkl"
+    },
+    {
+      "key": "B/australian/s0/f4",
+      "kind": "linear",
+      "K": 0,
+      "lam": 1000000.0,
+      "total_rank": 0,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\australian__s0__f4.pkl"
+    },
+    {
+      "key": "B/australian/s1/f0",
+      "kind": "linear",
+      "K": 0,
+      "lam": 1000000.0,
+      "total_rank": 0,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\australian__s1__f0.pkl"
+    },
+    {
+      "key": "B/australian/s1/f1",
+      "kind": "linear",
+      "K": 0,
+      "lam": 1000000.0,
+      "total_rank": 0,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\australian__s1__f1.pkl"
+    },
+    {
+      "key": "B/australian/s1/f2",
+      "kind": "linear",
+      "K": 0,
+      "lam": 1000000.0,
+      "total_rank": 0,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\australian__s1__f2.pkl"
+    },
+    {
+      "key": "B/australian/s1/f3",
+      "kind": "linear",
+      "K": 0,
+      "lam": 1000000.0,
+      "total_rank": 0,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\australian__s1__f3.pkl"
+    },
+    {
+      "key": "B/australian/s1/f4",
+      "kind": "linear",
+      "K": 0,
+      "lam": 1000000.0,
+      "total_rank": 0,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\australian__s1__f4.pkl"
+    },
+    {
+      "key": "B/australian/s2/f0",
+      "kind": "linear",
+      "K": 0,
+      "lam": 1000000.0,
+      "total_rank": 0,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\australian__s2__f0.pkl"
+    },
+    {
+      "key": "B/australian/s2/f1",
+      "kind": "linear",
+      "K": 0,
+      "lam": 1000000.0,
+      "total_rank": 0,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\australian__s2__f1.pkl"
+    },
+    {
+      "key": "B/australian/s2/f2",
+      "kind": "linear",
+      "K": 0,
+      "lam": 1000000.0,
+      "total_rank": 0,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\australian__s2__f2.pkl"
+    },
+    {
+      "key": "B/australian/s2/f3",
+      "kind": "linear",
+      "K": 0,
+      "lam": 1000000.0,
+      "total_rank": 0,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\australian__s2__f3.pkl"
+    },
+    {
+      "key": "B/australian/s2/f4",
+      "kind": "linear",
+      "K": 0,
+      "lam": 1000000.0,
+      "total_rank": 0,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\australian__s2__f4.pkl"
+    },
+    {
+      "key": "B/australian/s3/f0",
+      "kind": "linear",
+      "K": 0,
+      "lam": 1000000.0,
+      "total_rank": 0,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\australian__s3__f0.pkl"
+    },
+    {
+      "key": "B/australian/s3/f1",
+      "kind": "linear",
+      "K": 0,
+      "lam": 1000000.0,
+      "total_rank": 0,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\australian__s3__f1.pkl"
+    },
+    {
+      "key": "B/australian/s3/f2",
+      "kind": "linear",
+      "K": 0,
+      "lam": 1000000.0,
+      "total_rank": 0,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\australian__s3__f2.pkl"
+    },
+    {
+      "key": "B/australian/s3/f3",
+      "kind": "linear",
+      "K": 0,
+      "lam": 1000000.0,
+      "total_rank": 0,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\australian__s3__f3.pkl"
+    },
+    {
+      "key": "B/australian/s3/f4",
+      "kind": "linear",
+      "K": 0,
+      "lam": 1000000.0,
+      "total_rank": 0,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\australian__s3__f4.pkl"
+    },
+    {
+      "key": "B/australian/s4/f0",
+      "kind": "linear",
+      "K": 0,
+      "lam": 1000000.0,
+      "total_rank": 0,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\australian__s4__f0.pkl"
+    },
+    {
+      "key": "B/australian/s4/f1",
+      "kind": "linear",
+      "K": 0,
+      "lam": 1000000.0,
+      "total_rank": 0,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\australian__s4__f1.pkl"
+    },
+    {
+      "key": "B/australian/s4/f2",
+      "kind": "linear",
+      "K": 0,
+      "lam": 1000000.0,
+      "total_rank": 0,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\australian__s4__f2.pkl"
+    },
+    {
+      "key": "B/australian/s4/f3",
+      "kind": "linear",
+      "K": 0,
+      "lam": 1000000.0,
+      "total_rank": 0,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\australian__s4__f3.pkl"
+    },
+    {
+      "key": "B/australian/s4/f4",
+      "kind": "linear",
+      "K": 0,
+      "lam": 1000000.0,
+      "total_rank": 0,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\australian__s4__f4.pkl"
+    },
+    {
+      "key": "B/lending/s0/f0",
+      "kind": "linear",
+      "K": 0,
+      "lam": 1000000.0,
+      "total_rank": 0,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\lending__s0__f0.pkl"
+    },
+    {
+      "key": "B/lending/s0/f1",
+      "kind": "linear",
+      "K": 0,
+      "lam": 1000000.0,
+      "total_rank": 0,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\lending__s0__f1.pkl"
+    },
+    {
+      "key": "B/lending/s0/f2",
+      "kind": "linear",
+      "K": 0,
+      "lam": 1000000.0,
+      "total_rank": 0,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\lending__s0__f2.pkl"
+    },
+    {
+      "key": "B/lending/s0/f3",
+      "kind": "linear",
+      "K": 0,
+      "lam": 1000000.0,
+      "total_rank": 0,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\lending__s0__f3.pkl"
+    },
+    {
+      "key": "B/lending/s0/f4",
+      "kind": "linear",
+      "K": 0,
+      "lam": 1000000.0,
+      "total_rank": 0,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\lending__s0__f4.pkl"
+    },
+    {
+      "key": "B/lending/s1/f0",
+      "kind": "linear",
+      "K": 0,
+      "lam": 1000000.0,
+      "total_rank": 0,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\lending__s1__f0.pkl"
+    },
+    {
+      "key": "B/lending/s1/f1",
+      "kind": "linear",
+      "K": 0,
+      "lam": 1000000.0,
+      "total_rank": 0,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\lending__s1__f1.pkl"
+    },
+    {
+      "key": "B/lending/s1/f2",
+      "kind": "linear",
+      "K": 0,
+      "lam": 1000000.0,
+      "total_rank": 0,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\lending__s1__f2.pkl"
+    },
+    {
+      "key": "B/lending/s1/f3",
+      "kind": "linear",
+      "K": 0,
+      "lam": 1000000.0,
+      "total_rank": 0,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\lending__s1__f3.pkl"
+    },
+    {
+      "key": "B/lending/s1/f4",
+      "kind": "linear",
+      "K": 0,
+      "lam": 1000000.0,
+      "total_rank": 0,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\lending__s1__f4.pkl"
+    },
+    {
+      "key": "B/lending/s2/f0",
+      "kind": "linear",
+      "K": 0,
+      "lam": 1000000.0,
+      "total_rank": 0,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\lending__s2__f0.pkl"
+    },
+    {
+      "key": "B/lending/s2/f1",
+      "kind": "linear",
+      "K": 0,
+      "lam": 1000000.0,
+      "total_rank": 0,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\lending__s2__f1.pkl"
+    },
+    {
+      "key": "B/lending/s2/f2",
+      "kind": "linear",
+      "K": 0,
+      "lam": 1000000.0,
+      "total_rank": 0,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\lending__s2__f2.pkl"
+    },
+    {
+      "key": "B/lending/s2/f3",
+      "kind": "linear",
+      "K": 0,
+      "lam": 1000000.0,
+      "total_rank": 0,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\lending__s2__f3.pkl"
+    },
+    {
+      "key": "B/lending/s2/f4",
+      "kind": "linear",
+      "K": 0,
+      "lam": 1000000.0,
+      "total_rank": 0,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\lending__s2__f4.pkl"
+    },
+    {
+      "key": "B/lending/s3/f0",
+      "kind": "linear",
+      "K": 0,
+      "lam": 1000000.0,
+      "total_rank": 0,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\lending__s3__f0.pkl"
+    },
+    {
+      "key": "B/lending/s3/f1",
+      "kind": "linear",
+      "K": 0,
+      "lam": 1000000.0,
+      "total_rank": 0,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\lending__s3__f1.pkl"
+    },
+    {
+      "key": "B/lending/s3/f2",
+      "kind": "linear",
+      "K": 0,
+      "lam": 1000000.0,
+      "total_rank": 0,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\lending__s3__f2.pkl"
+    },
+    {
+      "key": "B/lending/s3/f3",
+      "kind": "linear",
+      "K": 0,
+      "lam": 1000000.0,
+      "total_rank": 0,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\lending__s3__f3.pkl"
+    },
+    {
+      "key": "B/lending/s3/f4",
+      "kind": "linear",
+      "K": 0,
+      "lam": 1000000.0,
+      "total_rank": 0,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\lending__s3__f4.pkl"
+    },
+    {
+      "key": "B/lending/s4/f0",
+      "kind": "linear",
+      "K": 0,
+      "lam": 1000000.0,
+      "total_rank": 0,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\lending__s4__f0.pkl"
+    },
+    {
+      "key": "B/lending/s4/f1",
+      "kind": "linear",
+      "K": 0,
+      "lam": 1000000.0,
+      "total_rank": 0,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\lending__s4__f1.pkl"
+    },
+    {
+      "key": "B/lending/s4/f2",
+      "kind": "linear",
+      "K": 0,
+      "lam": 1000000.0,
+      "total_rank": 0,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\lending__s4__f2.pkl"
+    },
+    {
+      "key": "B/lending/s4/f3",
+      "kind": "linear",
+      "K": 0,
+      "lam": 1000000.0,
+      "total_rank": 0,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\lending__s4__f3.pkl"
+    },
+    {
+      "key": "B/lending/s4/f4",
+      "kind": "linear",
+      "K": 0,
+      "lam": 1000000.0,
+      "total_rank": 0,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\lending__s4__f4.pkl"
+    },
+    {
+      "key": "B/chinese/s0/f0",
+      "kind": "linear",
+      "K": 0,
+      "lam": 1000000.0,
+      "total_rank": 0,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\chinese__s0__f0.pkl"
+    },
+    {
+      "key": "B/chinese/s0/f1",
+      "kind": "linear",
+      "K": 0,
+      "lam": 1000000.0,
+      "total_rank": 0,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\chinese__s0__f1.pkl"
+    },
+    {
+      "key": "B/chinese/s0/f2",
+      "kind": "linear",
+      "K": 0,
+      "lam": 1000000.0,
+      "total_rank": 0,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\chinese__s0__f2.pkl"
+    },
+    {
+      "key": "B/chinese/s0/f3",
+      "kind": "linear",
+      "K": 0,
+      "lam": 1000000.0,
+      "total_rank": 0,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\chinese__s0__f3.pkl"
+    },
+    {
+      "key": "B/chinese/s0/f4",
+      "kind": "linear",
+      "K": 0,
+      "lam": 1000000.0,
+      "total_rank": 0,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\chinese__s0__f4.pkl"
+    },
+    {
+      "key": "B/chinese/s1/f0",
+      "kind": "linear",
+      "K": 0,
+      "lam": 1000000.0,
+      "total_rank": 0,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\chinese__s1__f0.pkl"
+    },
+    {
+      "key": "B/chinese/s1/f1",
+      "kind": "linear",
+      "K": 0,
+      "lam": 1000000.0,
+      "total_rank": 0,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\chinese__s1__f1.pkl"
+    },
+    {
+      "key": "B/chinese/s1/f2",
+      "kind": "linear",
+      "K": 0,
+      "lam": 1000000.0,
+      "total_rank": 0,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\chinese__s1__f2.pkl"
+    },
+    {
+      "key": "B/chinese/s1/f3",
+      "kind": "linear",
+      "K": 0,
+      "lam": 1000000.0,
+      "total_rank": 0,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\chinese__s1__f3.pkl"
+    },
+    {
+      "key": "B/chinese/s1/f4",
+      "kind": "linear",
+      "K": 0,
+      "lam": 1000000.0,
+      "total_rank": 0,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\chinese__s1__f4.pkl"
+    },
+    {
+      "key": "B/chinese/s2/f0",
+      "kind": "linear",
+      "K": 0,
+      "lam": 1000000.0,
+      "total_rank": 0,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\chinese__s2__f0.pkl"
+    },
+    {
+      "key": "B/chinese/s2/f1",
+      "kind": "linear",
+      "K": 0,
+      "lam": 1000000.0,
+      "total_rank": 0,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\chinese__s2__f1.pkl"
+    },
+    {
+      "key": "B/chinese/s2/f2",
+      "kind": "linear",
+      "K": 0,
+      "lam": 1000000.0,
+      "total_rank": 0,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\chinese__s2__f2.pkl"
+    },
+    {
+      "key": "B/chinese/s2/f3",
+      "kind": "linear",
+      "K": 0,
+      "lam": 1000000.0,
+      "total_rank": 0,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\chinese__s2__f3.pkl"
+    },
+    {
+      "key": "B/chinese/s2/f4",
+      "kind": "linear",
+      "K": 0,
+      "lam": 1000000.0,
+      "total_rank": 0,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\chinese__s2__f4.pkl"
+    },
+    {
+      "key": "B/chinese/s3/f0",
+      "kind": "gam",
+      "K": 3,
+      "lam": 30.0,
+      "total_rank": 77,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\chinese__s3__f0.pkl"
+    },
+    {
+      "key": "B/chinese/s3/f1",
+      "kind": "linear",
+      "K": 0,
+      "lam": 1000000.0,
+      "total_rank": 0,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\chinese__s3__f1.pkl"
+    },
+    {
+      "key": "B/chinese/s3/f2",
+      "kind": "linear",
+      "K": 0,
+      "lam": 1000000.0,
+      "total_rank": 0,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\chinese__s3__f2.pkl"
+    },
+    {
+      "key": "B/chinese/s3/f3",
+      "kind": "linear",
+      "K": 0,
+      "lam": 1000000.0,
+      "total_rank": 0,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\chinese__s3__f3.pkl"
+    },
+    {
+      "key": "B/chinese/s3/f4",
+      "kind": "linear",
+      "K": 0,
+      "lam": 1000000.0,
+      "total_rank": 0,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\chinese__s3__f4.pkl"
+    },
+    {
+      "key": "B/chinese/s4/f0",
+      "kind": "linear",
+      "K": 0,
+      "lam": 1000000.0,
+      "total_rank": 0,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\chinese__s4__f0.pkl"
+    },
+    {
+      "key": "B/chinese/s4/f1",
+      "kind": "linear",
+      "K": 0,
+      "lam": 1000000.0,
+      "total_rank": 0,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\chinese__s4__f1.pkl"
+    },
+    {
+      "key": "B/chinese/s4/f2",
+      "kind": "linear",
+      "K": 0,
+      "lam": 1000000.0,
+      "total_rank": 0,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\chinese__s4__f2.pkl"
+    },
+    {
+      "key": "B/chinese/s4/f3",
+      "kind": "linear",
+      "K": 0,
+      "lam": 1000000.0,
+      "total_rank": 0,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\chinese__s4__f3.pkl"
+    },
+    {
+      "key": "B/chinese/s4/f4",
+      "kind": "linear",
+      "K": 0,
+      "lam": 1000000.0,
+      "total_rank": 0,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\chinese__s4__f4.pkl"
+    },
+    {
+      "key": "B/default/s0/f0",
+      "kind": "gam",
+      "K": 3,
+      "lam": 30.0,
+      "total_rank": 61,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\default__s0__f0.pkl"
+    },
+    {
+      "key": "B/default/s0/f1",
+      "kind": "gam",
+      "K": 3,
+      "lam": 30.0,
+      "total_rank": 61,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\default__s0__f1.pkl"
+    },
+    {
+      "key": "B/default/s0/f2",
+      "kind": "gam",
+      "K": 5,
+      "lam": 30.0,
+      "total_rank": 90,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\default__s0__f2.pkl"
+    },
+    {
+      "key": "B/default/s0/f3",
+      "kind": "gam",
+      "K": 3,
+      "lam": 30.0,
+      "total_rank": 61,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\default__s0__f3.pkl"
+    },
+    {
+      "key": "B/default/s0/f4",
+      "kind": "gam",
+      "K": 3,
+      "lam": 30.0,
+      "total_rank": 61,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\default__s0__f4.pkl"
+    },
+    {
+      "key": "B/default/s1/f0",
+      "kind": "gam",
+      "K": 3,
+      "lam": 30.0,
+      "total_rank": 61,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\default__s1__f0.pkl"
+    },
+    {
+      "key": "B/default/s1/f1",
+      "kind": "gam",
+      "K": 5,
+      "lam": 30.0,
+      "total_rank": 90,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\default__s1__f1.pkl"
+    },
+    {
+      "key": "B/default/s1/f2",
+      "kind": "gam",
+      "K": 3,
+      "lam": 30.0,
+      "total_rank": 61,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\default__s1__f2.pkl"
+    },
+    {
+      "key": "B/gmsc/s0/f0",
+      "kind": "linear",
+      "K": 0,
+      "lam": 1000000.0,
+      "total_rank": 0,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\gmsc__s0__f0.pkl"
+    },
+    {
+      "key": "B/gmsc/s0/f2",
+      "kind": "linear",
+      "K": 0,
+      "lam": 1000000.0,
+      "total_rank": 0,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\gmsc__s0__f2.pkl"
+    },
+    {
+      "key": "B/gmsc/s0/f3",
+      "kind": "linear",
+      "K": 0,
+      "lam": 1000000.0,
+      "total_rank": 0,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\gmsc__s0__f3.pkl"
+    },
+    {
+      "key": "B/gmsc/s0/f4",
+      "kind": "linear",
+      "K": 0,
+      "lam": 1000000.0,
+      "total_rank": 0,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\gmsc__s0__f4.pkl"
+    },
+    {
+      "key": "B/gmsc/s1/f1",
+      "kind": "linear",
+      "K": 0,
+      "lam": 1000000.0,
+      "total_rank": 0,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\gmsc__s1__f1.pkl"
+    },
+    {
+      "key": "B/gmsc/s1/f2",
+      "kind": "linear",
+      "K": 0,
+      "lam": 1000000.0,
+      "total_rank": 0,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\gmsc__s1__f2.pkl"
+    }
+  ],
+  "affected_K3": [
+    {
+      "key": "B/australian/s0/f2",
+      "kind": "gam",
+      "K": 3,
+      "lam": 30.0,
+      "total_rank": 11,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\australian__s0__f2.pkl"
+    },
+    {
+      "key": "B/chinese/s3/f0",
+      "kind": "gam",
+      "K": 3,
+      "lam": 30.0,
+      "total_rank": 77,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\chinese__s3__f0.pkl"
+    },
+    {
+      "key": "B/default/s0/f0",
+      "kind": "gam",
+      "K": 3,
+      "lam": 30.0,
+      "total_rank": 61,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\default__s0__f0.pkl"
+    },
+    {
+      "key": "B/default/s0/f1",
+      "kind": "gam",
+      "K": 3,
+      "lam": 30.0,
+      "total_rank": 61,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\default__s0__f1.pkl"
+    },
+    {
+      "key": "B/default/s0/f3",
+      "kind": "gam",
+      "K": 3,
+      "lam": 30.0,
+      "total_rank": 61,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\default__s0__f3.pkl"
+    },
+    {
+      "key": "B/default/s0/f4",
+      "kind": "gam",
+      "K": 3,
+      "lam": 30.0,
+      "total_rank": 61,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\default__s0__f4.pkl"
+    },
+    {
+      "key": "B/default/s1/f0",
+      "kind": "gam",
+      "K": 3,
+      "lam": 30.0,
+      "total_rank": 61,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\default__s1__f0.pkl"
+    },
+    {
+      "key": "B/default/s1/f2",
+      "kind": "gam",
+      "K": 3,
+      "lam": 30.0,
+      "total_rank": 61,
+      "path": "D:\\AI\\clawsgo\\project-20261206-1\\results_v3\\checkpoints\\arms\\B\\default__s1__f2.pkl"
+    }
+  ],
+  "b_config_counts": {
+    "('linear', 0)": 79,
+    "('gam', 3)": 8,
+    "('gam', 5)": 2
+  }
+}

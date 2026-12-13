@@ -1,0 +1,1046 @@
+{
+ "NRuns": {
+  "value": 2625,
+  "source": "runs.csv rows"
+ },
+ "NSplits": {
+  "value": 125,
+  "source": "unique (dataset,seed,fold)"
+ },
+ "NModels": {
+  "value": 21,
+  "source": "runs.csv models"
+ },
+ "NMatched": {
+  "value": 45,
+  "source": "calibration_m1/matched_45.csv"
+ },
+ "NCalMethods": {
+  "value": 6,
+  "source": "calibrators"
+ },
+ "NAus": {
+  "value": 690,
+  "source": "load_raw"
+ },
+ "DAus": {
+  "value": 14,
+  "source": "load_raw"
+ },
+ "PosAus": {
+  "value": 44.492753623188406,
+  "source": "load_raw"
+ },
+ "IRAus": {
+  "value": 1.247557003257329,
+  "source": "load_raw"
+ },
+ "NtrAus": {
+  "value": 552,
+  "source": "runs.csv"
+ },
+ "NLend": {
+  "value": 9578,
+  "source": "load_raw"
+ },
+ "DLend": {
+  "value": 12,
+  "source": "load_raw"
+ },
+ "PosLend": {
+  "value": 16.005429108373356,
+  "source": "load_raw"
+ },
+ "IRLend": {
+  "value": 5.247879973907371,
+  "source": "load_raw"
+ },
+ "NtrLend": {
+  "value": 7662,
+  "source": "runs.csv"
+ },
+ "NChina": {
+  "value": 10000,
+  "source": "load_raw"
+ },
+ "DChina": {
+  "value": 30,
+  "source": "load_raw"
+ },
+ "PosChina": {
+  "value": 16.830000000000002,
+  "source": "load_raw"
+ },
+ "IRChina": {
+  "value": 4.941770647653001,
+  "source": "load_raw"
+ },
+ "NtrChina": {
+  "value": 8000,
+  "source": "runs.csv"
+ },
+ "NDef": {
+  "value": 30000,
+  "source": "load_raw"
+ },
+ "DDef": {
+  "value": 23,
+  "source": "load_raw"
+ },
+ "PosDef": {
+  "value": 22.12,
+  "source": "load_raw"
+ },
+ "IRDef": {
+  "value": 3.5207956600361663,
+  "source": "load_raw"
+ },
+ "NtrDef": {
+  "value": 24000,
+  "source": "runs.csv"
+ },
+ "NGmsc": {
+  "value": 150000,
+  "source": "load_raw"
+ },
+ "DGmsc": {
+  "value": 10,
+  "source": "load_raw"
+ },
+ "PosGmsc": {
+  "value": 6.683999999999999,
+  "source": "load_raw"
+ },
+ "IRGmsc": {
+  "value": 13.961101137043686,
+  "source": "load_raw"
+ },
+ "NtrGmsc": {
+  "value": 120000,
+  "source": "runs.csv"
+ },
+ "AUCAggFS": {
+  "value": 0.8133602932156189,
+  "source": "FuzzySynergy auc"
+ },
+ "FaggFS": {
+  "value": 0.524445820147554,
+  "source": "FuzzySynergy f1@0.5"
+ },
+ "MaggFS": {
+  "value": 0.42214704985360274,
+  "source": "FuzzySynergy mcc@0.5"
+ },
+ "MtFS": {
+  "value": 0.42605534158168035,
+  "source": "FuzzySynergy mcc_tau"
+ },
+ "AUCAggA": {
+  "value": 0.8129327151341438,
+  "source": "V3B auc"
+ },
+ "FaggA": {
+  "value": 0.5243839553263607,
+  "source": "V3B f1@0.5"
+ },
+ "MaggA": {
+  "value": 0.4205300129982931,
+  "source": "V3B mcc@0.5"
+ },
+ "MtA": {
+  "value": 0.4236498374014,
+  "source": "V3B mcc_tau"
+ },
+ "AUCAggCat": {
+  "value": 0.8097448869167732,
+  "source": "V3A auc"
+ },
+ "FaggCat": {
+  "value": 0.523507680790095,
+  "source": "V3A f1@0.5"
+ },
+ "MaggCat": {
+  "value": 0.41914441706757427,
+  "source": "V3A mcc@0.5"
+ },
+ "MtCat": {
+  "value": 0.4214406411368607,
+  "source": "V3A mcc_tau"
+ },
+ "AUCAggFL": {
+  "value": 0.8055929657756494,
+  "source": "FuzzyLogit auc"
+ },
+ "FaggFL": {
+  "value": 0.5196270197300419,
+  "source": "FuzzyLogit f1@0.5"
+ },
+ "MaggFL": {
+  "value": 0.4134211846515771,
+  "source": "FuzzyLogit mcc@0.5"
+ },
+ "MtFL": {
+  "value": 0.4216557938198221,
+  "source": "FuzzyLogit mcc_tau"
+ },
+ "AUCAggFG": {
+  "value": 0.8095156405376611,
+  "source": "FuzzyGAM auc"
+ },
+ "FaggFG": {
+  "value": 0.5214434919764647,
+  "source": "FuzzyGAM f1@0.5"
+ },
+ "MaggFG": {
+  "value": 0.41602133802159547,
+  "source": "FuzzyGAM mcc@0.5"
+ },
+ "MtFG": {
+  "value": 0.4212610013389063,
+  "source": "FuzzyGAM mcc_tau"
+ },
+ "AUCAggRF": {
+  "value": 0.8235886988540961,
+  "source": "RF auc"
+ },
+ "FaggRF": {
+  "value": 0.38708753982790634,
+  "source": "RF f1@0.5"
+ },
+ "MaggRF": {
+  "value": 0.3486743238074675,
+  "source": "RF mcc@0.5"
+ },
+ "MtRF": {
+  "value": 0.43601692399571496,
+  "source": "RF mcc_tau"
+ },
+ "AUCAggGBDT": {
+  "value": 0.8212859722010957,
+  "source": "GBDT auc"
+ },
+ "FaggGBDT": {
+  "value": 0.4139502062136243,
+  "source": "GBDT f1@0.5"
+ },
+ "MaggGBDT": {
+  "value": 0.37009637101741877,
+  "source": "GBDT mcc@0.5"
+ },
+ "MtGBDT": {
+  "value": 0.43223449290602645,
+  "source": "GBDT mcc_tau"
+ },
+ "AUCAggLR": {
+  "value": 0.8042287905773382,
+  "source": "LR auc"
+ },
+ "FaggLR": {
+  "value": 0.37096104303643185,
+  "source": "LR f1@0.5"
+ },
+ "MaggLR": {
+  "value": 0.34346014533296143,
+  "source": "LR mcc@0.5"
+ },
+ "MtLR": {
+  "value": 0.41770054232977877,
+  "source": "LR mcc_tau"
+ },
+ "RankFS": {
+  "value": 9.88,
+  "source": "avg rank FS"
+ },
+ "RankA": {
+  "value": 9.18,
+  "source": "avg rank A"
+ },
+ "RankFL": {
+  "value": 10.74,
+  "source": "avg rank FL"
+ },
+ "RankRF": {
+  "value": 2.44,
+  "source": "avg rank RF"
+ },
+ "FriedmanP": {
+  "value": 1.8657823779120512e-48,
+  "source": "summary.json"
+ },
+ "CD": {
+  "value": 6.263639831998869,
+  "source": "summary.json"
+ },
+ "GAMAus": {
+  "value": -0.004654738583431306,
+  "source": "GAM-Logit australian"
+ },
+ "BAus": {
+  "value": 0.0002051282051282044,
+  "source": "B-Logit australian"
+ },
+ "GAMLend": {
+  "value": -0.012384944664747701,
+  "source": "GAM-Logit lending"
+ },
+ "BLend": {
+  "value": 0.0,
+  "source": "B-Logit lending"
+ },
+ "GAMChina": {
+  "value": -0.004733785823890973,
+  "source": "GAM-Logit chinese"
+ },
+ "BChina": {
+  "value": -0.00019717261904761863,
+  "source": "B-Logit chinese"
+ },
+ "GAMDef": {
+  "value": 0.04047382854940402,
+  "source": "GAM-Logit default"
+ },
+ "BDef": {
+  "value": 0.03575669843576353,
+  "source": "B-Logit default"
+ },
+ "GAMGmsc": {
+  "value": 0.0009130143327252061,
+  "source": "GAM-Logit gmsc"
+ },
+ "BGmsc": {
+  "value": 0.000934092770627184,
+  "source": "B-Logit gmsc"
+ },
+ "RetainPct": {
+  "value": 88.34523374065647,
+  "source": "Default retention"
+ },
+ "NLinear": {
+  "value": 88,
+  "source": "B arm linear"
+ },
+ "NKThree": {
+  "value": 34,
+  "source": "B arm K=3"
+ },
+ "NKFive": {
+  "value": 3,
+  "source": "B arm K=5"
+ },
+ "FLAUCAus": {
+  "value": 0.9272923251055678,
+  "source": "FuzzyLogit auc australian"
+ },
+ "FLFAus": {
+  "value": 0.8460360750410976,
+  "source": "FuzzyLogit f1@0.5 australian"
+ },
+ "FLMAus": {
+  "value": 0.7187472949048993,
+  "source": "FuzzyLogit mcc@0.5 australian"
+ },
+ "FGAUCAus": {
+  "value": 0.9226375865221367,
+  "source": "FuzzyGAM auc australian"
+ },
+ "FGFAus": {
+  "value": 0.8503979953292554,
+  "source": "FuzzyGAM f1@0.5 australian"
+ },
+ "FGMAus": {
+  "value": 0.7291598259791381,
+  "source": "FuzzyGAM mcc@0.5 australian"
+ },
+ "CatAUCAus": {
+  "value": 0.9179456416060832,
+  "source": "V3A auc australian"
+ },
+ "CatFAus": {
+  "value": 0.8417077551915029,
+  "source": "V3A f1@0.5 australian"
+ },
+ "CatMAus": {
+  "value": 0.7148868909485678,
+  "source": "V3A mcc@0.5 australian"
+ },
+ "AAUCAus": {
+  "value": 0.927497453310696,
+  "source": "V3B auc australian"
+ },
+ "AFAus": {
+  "value": 0.8452133285196216,
+  "source": "V3B f1@0.5 australian"
+ },
+ "AMAus": {
+  "value": 0.7175662782466072,
+  "source": "V3B mcc@0.5 australian"
+ },
+ "FSAUCAus": {
+  "value": 0.9264792419427395,
+  "source": "FuzzySynergy auc australian"
+ },
+ "FSFAus": {
+  "value": 0.8508943059641827,
+  "source": "FuzzySynergy f1@0.5 australian"
+ },
+ "FSMAus": {
+  "value": 0.727796929779961,
+  "source": "FuzzySynergy mcc@0.5 australian"
+ },
+ "RFAUCAus": {
+  "value": 0.935071176701058,
+  "source": "RF auc australian"
+ },
+ "RFFAus": {
+  "value": 0.8435697507849702,
+  "source": "RF f1@0.5 australian"
+ },
+ "RFMAus": {
+  "value": 0.7235043656600485,
+  "source": "RF mcc@0.5 australian"
+ },
+ "GBDTAUCAus": {
+  "value": 0.9300264391334001,
+  "source": "GBDT auc australian"
+ },
+ "GBDTFAus": {
+  "value": 0.8520883610483179,
+  "source": "GBDT f1@0.5 australian"
+ },
+ "GBDTMAus": {
+  "value": 0.7354698063291276,
+  "source": "GBDT mcc@0.5 australian"
+ },
+ "FLAUCLend": {
+  "value": 0.6598131682460804,
+  "source": "FuzzyLogit auc lending"
+ },
+ "FLFLend": {
+  "value": 0.3204328736928538,
+  "source": "FuzzyLogit f1@0.5 lending"
+ },
+ "FLMLend": {
+  "value": 0.16335062291165553,
+  "source": "FuzzyLogit mcc@0.5 lending"
+ },
+ "FGAUCLend": {
+  "value": 0.6474282235813327,
+  "source": "FuzzyGAM auc lending"
+ },
+ "FGFLend": {
+  "value": 0.30846635405835765,
+  "source": "FuzzyGAM f1@0.5 lending"
+ },
+ "FGMLend": {
+  "value": 0.14462558107398327,
+  "source": "FuzzyGAM mcc@0.5 lending"
+ },
+ "CatAUCLend": {
+  "value": 0.6474282235813327,
+  "source": "V3A auc lending"
+ },
+ "CatFLend": {
+  "value": 0.30846635405835765,
+  "source": "V3A f1@0.5 lending"
+ },
+ "CatMLend": {
+  "value": 0.14462558107398327,
+  "source": "V3A mcc@0.5 lending"
+ },
+ "AAUCLend": {
+  "value": 0.6598131682460804,
+  "source": "V3B auc lending"
+ },
+ "AFLend": {
+  "value": 0.3204328736928538,
+  "source": "V3B f1@0.5 lending"
+ },
+ "AMLend": {
+  "value": 0.16335062291165553,
+  "source": "V3B mcc@0.5 lending"
+ },
+ "FSAUCLend": {
+  "value": 0.6595043398831619,
+  "source": "FuzzySynergy auc lending"
+ },
+ "FSFLend": {
+  "value": 0.31899712511792006,
+  "source": "FuzzySynergy f1@0.5 lending"
+ },
+ "FSMLend": {
+  "value": 0.16122573814757765,
+  "source": "FuzzySynergy mcc@0.5 lending"
+ },
+ "RFAUCLend": {
+  "value": 0.6633969079657899,
+  "source": "RF auc lending"
+ },
+ "RFFLend": {
+  "value": 0.00412576670641186,
+  "source": "RF f1@0.5 lending"
+ },
+ "RFMLend": {
+  "value": 0.009349225064634748,
+  "source": "RF mcc@0.5 lending"
+ },
+ "GBDTAUCLend": {
+  "value": 0.656195850912288,
+  "source": "GBDT auc lending"
+ },
+ "GBDTFLend": {
+  "value": 0.03705147931040735,
+  "source": "GBDT f1@0.5 lending"
+ },
+ "GBDTMLend": {
+  "value": 0.05220451887501342,
+  "source": "GBDT mcc@0.5 lending"
+ },
+ "FLAUCChina": {
+  "value": 0.8594052423815424,
+  "source": "FuzzyLogit auc chinese"
+ },
+ "FLFChina": {
+  "value": 0.555470942808865,
+  "source": "FuzzyLogit f1@0.5 chinese"
+ },
+ "FLMChina": {
+  "value": 0.4740388441099689,
+  "source": "FuzzyLogit mcc@0.5 chinese"
+ },
+ "FGAUCChina": {
+  "value": 0.8546714565576514,
+  "source": "FuzzyGAM auc chinese"
+ },
+ "FGFChina": {
+  "value": 0.5512712122156658,
+  "source": "FuzzyGAM f1@0.5 chinese"
+ },
+ "FGMChina": {
+  "value": 0.45610239448959516,
+  "source": "FuzzyGAM mcc@0.5 chinese"
+ },
+ "CatAUCChina": {
+  "value": 0.8594496379274479,
+  "source": "V3A auc chinese"
+ },
+ "CatFChina": {
+  "value": 0.5670703253566647,
+  "source": "V3A f1@0.5 chinese"
+ },
+ "CatMChina": {
+  "value": 0.48636669450701275,
+  "source": "V3A mcc@0.5 chinese"
+ },
+ "AAUCChina": {
+  "value": 0.8592080697624948,
+  "source": "V3B auc chinese"
+ },
+ "AFChina": {
+  "value": 0.5553102556891896,
+  "source": "V3B f1@0.5 chinese"
+ },
+ "AMChina": {
+  "value": 0.47364490828584804,
+  "source": "V3B mcc@0.5 chinese"
+ },
+ "FSAUCChina": {
+  "value": 0.8582661783191583,
+  "source": "FuzzySynergy auc chinese"
+ },
+ "FSFChina": {
+  "value": 0.5579650766308238,
+  "source": "FuzzySynergy f1@0.5 chinese"
+ },
+ "FSMChina": {
+  "value": 0.4737053853040545,
+  "source": "FuzzySynergy mcc@0.5 chinese"
+ },
+ "RFAUCChina": {
+  "value": 0.8743217498058384,
+  "source": "RF auc chinese"
+ },
+ "RFFChina": {
+  "value": 0.3514340647518969,
+  "source": "RF f1@0.5 chinese"
+ },
+ "RFMChina": {
+  "value": 0.3125962010497754,
+  "source": "RF mcc@0.5 chinese"
+ },
+ "GBDTAUCChina": {
+  "value": 0.8752560480312755,
+  "source": "GBDT auc chinese"
+ },
+ "GBDTFChina": {
+  "value": 0.40879181060990966,
+  "source": "GBDT f1@0.5 chinese"
+ },
+ "GBDTMChina": {
+  "value": 0.3399927914973683,
+  "source": "GBDT mcc@0.5 chinese"
+ },
+ "FLAUCDef": {
+  "value": 0.7262390110925072,
+  "source": "FuzzyLogit auc default"
+ },
+ "FLFDef": {
+  "value": 0.5074334970618001,
+  "source": "FuzzyLogit f1@0.5 default"
+ },
+ "FLMDef": {
+  "value": 0.36330678006543843,
+  "source": "FuzzyLogit mcc@0.5 default"
+ },
+ "FGAUCDef": {
+  "value": 0.7667128396419113,
+  "source": "FuzzyGAM auc default"
+ },
+ "FGFDef": {
+  "value": 0.5236850815958921,
+  "source": "FuzzyGAM f1@0.5 default"
+ },
+ "FGMDef": {
+  "value": 0.39832297884425655,
+  "source": "FuzzyGAM mcc@0.5 default"
+ },
+ "CatAUCDef": {
+  "value": 0.7677728350837275,
+  "source": "V3A auc default"
+ },
+ "CatFDef": {
+  "value": 0.5268971526607976,
+  "source": "V3A f1@0.5 default"
+ },
+ "CatMDef": {
+  "value": 0.39794700908730357,
+  "source": "V3A mcc@0.5 default"
+ },
+ "AAUCDef": {
+  "value": 0.7619957095282709,
+  "source": "V3B auc default"
+ },
+ "AFDef": {
+  "value": 0.5299945306743845,
+  "source": "V3B f1@0.5 default"
+ },
+ "AMDef": {
+  "value": 0.3972428014397733,
+  "source": "V3B mcc@0.5 default"
+ },
+ "FSAUCDef": {
+  "value": 0.7667127628067092,
+  "source": "FuzzySynergy auc default"
+ },
+ "FSFDef": {
+  "value": 0.523590889401399,
+  "source": "FuzzySynergy f1@0.5 default"
+ },
+ "FSMDef": {
+  "value": 0.3982171513711056,
+  "source": "FuzzySynergy mcc@0.5 default"
+ },
+ "RFAUCDef": {
+  "value": 0.7809206319398804,
+  "source": "RF auc default"
+ },
+ "RFFDef": {
+  "value": 0.4693444957997688,
+  "source": "RF f1@0.5 default"
+ },
+ "RFMDef": {
+  "value": 0.39933114264863795,
+  "source": "RF mcc@0.5 default"
+ },
+ "GBDTAUCDef": {
+  "value": 0.7812326773220184,
+  "source": "GBDT auc default"
+ },
+ "GBDTFDef": {
+  "value": 0.4756758178960122,
+  "source": "GBDT f1@0.5 default"
+ },
+ "GBDTMDef": {
+  "value": 0.40487671251201235,
+  "source": "GBDT mcc@0.5 default"
+ },
+ "FLAUCGmsc": {
+  "value": 0.8552150820525491,
+  "source": "FuzzyLogit auc gmsc"
+ },
+ "FLFGmsc": {
+  "value": 0.3687617100455928,
+  "source": "FuzzyLogit f1@0.5 gmsc"
+ },
+ "FLMGmsc": {
+  "value": 0.34766238126592364,
+  "source": "FuzzyLogit mcc@0.5 gmsc"
+ },
+ "FGAUCGmsc": {
+  "value": 0.8561280963852745,
+  "source": "FuzzyGAM auc gmsc"
+ },
+ "FGFGmsc": {
+  "value": 0.37339681668315217,
+  "source": "FuzzyGAM f1@0.5 gmsc"
+ },
+ "FGMGmsc": {
+  "value": 0.3518959097210043,
+  "source": "FuzzyGAM mcc@0.5 gmsc"
+ },
+ "CatAUCGmsc": {
+  "value": 0.8561280963852745,
+  "source": "V3A auc gmsc"
+ },
+ "CatFGmsc": {
+  "value": 0.37339681668315217,
+  "source": "V3A f1@0.5 gmsc"
+ },
+ "CatMGmsc": {
+  "value": 0.3518959097210043,
+  "source": "V3A mcc@0.5 gmsc"
+ },
+ "AAUCGmsc": {
+  "value": 0.8561491748231763,
+  "source": "V3B auc gmsc"
+ },
+ "AFGmsc": {
+  "value": 0.3709687880557542,
+  "source": "V3B f1@0.5 gmsc"
+ },
+ "AMGmsc": {
+  "value": 0.3508454541075817,
+  "source": "V3B mcc@0.5 gmsc"
+ },
+ "FSAUCGmsc": {
+  "value": 0.8558389431263258,
+  "source": "FuzzySynergy auc gmsc"
+ },
+ "FSFGmsc": {
+  "value": 0.3707817036234446,
+  "source": "FuzzySynergy f1@0.5 gmsc"
+ },
+ "FSMGmsc": {
+  "value": 0.3497900446653152,
+  "source": "FuzzySynergy mcc@0.5 gmsc"
+ },
+ "RFAUCGmsc": {
+  "value": 0.8642330278579138,
+  "source": "RF auc gmsc"
+ },
+ "RFFGmsc": {
+  "value": 0.2669636210964839,
+  "source": "RF f1@0.5 gmsc"
+ },
+ "RFMGmsc": {
+  "value": 0.2985906846142406,
+  "source": "RF mcc@0.5 gmsc"
+ },
+ "GBDTAUCGmsc": {
+  "value": 0.863718845606497,
+  "source": "GBDT auc gmsc"
+ },
+ "GBDTFGmsc": {
+  "value": 0.2961435622034744,
+  "source": "GBDT f1@0.5 gmsc"
+ },
+ "GBDTMGmsc": {
+  "value": 0.31793802587357267,
+  "source": "GBDT mcc@0.5 gmsc"
+ },
+ "CalRawECE": {
+  "value": 0.1571545061137448,
+  "source": "calibration full V3B raw ece10"
+ },
+ "CalRawBrier": {
+  "value": 0.1377518065538001,
+  "source": "calibration full V3B raw brier"
+ },
+ "CalRawLL": {
+  "value": 0.4316332447059245,
+  "source": "calibration full V3B raw log_loss"
+ },
+ "CalRawAUC": {
+  "value": 0.8129326833951982,
+  "source": "calibration full V3B raw auc"
+ },
+ "CalPlattECE": {
+  "value": 0.0327220073425221,
+  "source": "calibration full V3B platt ece10"
+ },
+ "CalPlattBrier": {
+  "value": 0.1048869732920496,
+  "source": "calibration full V3B platt brier"
+ },
+ "CalPlattLL": {
+  "value": 0.343579676967781,
+  "source": "calibration full V3B platt log_loss"
+ },
+ "CalPlattAUC": {
+  "value": 0.8129326833951982,
+  "source": "calibration full V3B platt auc"
+ },
+ "ImpECE": {
+  "value": 79.17844791619359,
+  "source": "overall ECE gain"
+ },
+ "ImpBrier": {
+  "value": 23.858005266097805,
+  "source": "overall Brier gain"
+ },
+ "ImpLL": {
+  "value": 20.40008938563923,
+  "source": "overall LL gain"
+ },
+ "ImpECEAus": {
+  "value": -7.48684405996205,
+  "source": "ECE gain australian"
+ },
+ "ImpECEAusMag": {
+  "value": 7.48684405996205,
+  "source": "|ECE change| australian"
+ },
+ "ImpBrierAus": {
+  "value": -1.5622736087776312,
+  "source": "Brier gain australian"
+ },
+ "ImpLLAus": {
+  "value": -2.5131518484817983,
+  "source": "LL gain australian"
+ },
+ "ImpECELend": {
+  "value": 90.55805793461748,
+  "source": "ECE gain lending"
+ },
+ "ImpECELendMag": {
+  "value": 90.55805793461748,
+  "source": "|ECE change| lending"
+ },
+ "ImpBrierLend": {
+  "value": 31.93869615419126,
+  "source": "Brier gain lending"
+ },
+ "ImpLLLend": {
+  "value": 25.574454233827304,
+  "source": "LL gain lending"
+ },
+ "ImpECEChina": {
+  "value": 83.65206607202677,
+  "source": "ECE gain chinese"
+ },
+ "ImpECEChinaMag": {
+  "value": 83.65206607202677,
+  "source": "|ECE change| chinese"
+ },
+ "ImpBrierChina": {
+  "value": 22.30861976655788,
+  "source": "Brier gain chinese"
+ },
+ "ImpLLChina": {
+  "value": 18.358881329087385,
+  "source": "LL gain chinese"
+ },
+ "ImpECEDef": {
+  "value": 85.03003256146064,
+  "source": "ECE gain default"
+ },
+ "ImpECEDefMag": {
+  "value": 85.03003256146064,
+  "source": "|ECE change| default"
+ },
+ "ImpBrierDef": {
+  "value": 11.399857559074189,
+  "source": "Brier gain default"
+ },
+ "ImpLLDef": {
+  "value": 9.721255177298783,
+  "source": "LL gain default"
+ },
+ "ImpECEGmsc": {
+  "value": 97.43478211572763,
+  "source": "ECE gain gmsc"
+ },
+ "ImpECEGmscMag": {
+  "value": 97.43478211572763,
+  "source": "|ECE change| gmsc"
+ },
+ "ImpBrierGmsc": {
+  "value": 53.841519356117914,
+  "source": "Brier gain gmsc"
+ },
+ "ImpLLGmsc": {
+  "value": 50.37064480241662,
+  "source": "LL gain gmsc"
+ },
+ "MatLR": {
+  "value": 0.0412742650364976,
+  "source": "matched LR platt ECE"
+ },
+ "RelLR": {
+  "value": 23.586589197032005,
+  "source": "relative gain vs LR"
+ },
+ "MatRF": {
+  "value": 0.0396008963498475,
+  "source": "matched RF platt ECE"
+ },
+ "RelRF": {
+  "value": 20.35767721109638,
+  "source": "relative gain vs RF"
+ },
+ "MatGBDT": {
+  "value": 0.0401896371347787,
+  "source": "matched GBDT platt ECE"
+ },
+ "RelGBDT": {
+  "value": 21.524363127548895,
+  "source": "relative gain vs GBDT"
+ },
+ "MatCat": {
+  "value": 0.0348949302600915,
+  "source": "matched V3A platt ECE"
+ },
+ "RelCat": {
+  "value": 9.617031863464753,
+  "source": "relative gain vs V3A"
+ },
+ "MatA": {
+  "value": 0.0315390736982447,
+  "source": "matched V3B platt ECE"
+ },
+ "BestCalAus": {
+  "value": 0.07225255701245023,
+  "source": "matched best ECE australian GBDT isotonic"
+ },
+ "BestCalLend": {
+  "value": 0.01186416102581678,
+  "source": "matched best ECE lending RF logit_scale"
+ },
+ "BestCalChina": {
+  "value": 0.02081425371236454,
+  "source": "matched best ECE chinese V3A logit_scale"
+ },
+ "BestCalDef": {
+  "value": 0.01453979724643494,
+  "source": "matched best ECE default V3A logit_scale"
+ },
+ "BestCalGmsc": {
+  "value": 0.0031114256358608,
+  "source": "matched best ECE gmsc RF offset"
+ },
+ "ECEAusRaw": {
+  "value": 0.0893240227076508,
+  "source": "V3B raw ECE australian"
+ },
+ "ECEAusCal": {
+  "value": 0.0960115729958577,
+  "source": "V3B platt ECE australian"
+ },
+ "ECELendRaw": {
+  "value": 0.237189131363573,
+  "source": "V3B raw ECE lending"
+ },
+ "ECELendCal": {
+  "value": 0.0223952603687326,
+  "source": "V3B platt ECE lending"
+ },
+ "ECEChinaRaw": {
+  "value": 0.1318395244190119,
+  "source": "V3B raw ECE chinese"
+ },
+ "ECEChinaCal": {
+  "value": 0.0215530383429742,
+  "source": "V3B platt ECE chinese"
+ },
+ "ECEDefRaw": {
+  "value": 0.1229459114523138,
+  "source": "V3B raw ECE default"
+ },
+ "ECEDefCal": {
+  "value": 0.0184049629114268,
+  "source": "V3B platt ECE default"
+ },
+ "ECEGmscRaw": {
+  "value": 0.2044739406261742,
+  "source": "V3B raw ECE gmsc"
+ },
+ "ECEGmscCal": {
+  "value": 0.0052452020936191,
+  "source": "V3B platt ECE gmsc"
+ },
+ "BAUCP": {
+  "value": 0.00764908205529392,
+  "source": "wilcoxon V3B-FuzzyLogit-auc"
+ },
+ "BAUCDiff": {
+  "value": 0.007339749358494261,
+  "source": "mean diff V3B-FuzzyLogit-auc"
+ },
+ "BMCCP": {
+  "value": 0.004741768038406972,
+  "source": "wilcoxon V3B-FuzzyLogit-mcc_tau"
+ },
+ "BMCCDiff": {
+  "value": 0.001994043581577918,
+  "source": "mean diff V3B-FuzzyLogit-mcc_tau"
+ },
+ "FSFLFP": {
+  "value": 0.006129205226898193,
+  "source": "wilcoxon FuzzySynergy-FuzzyLogit-f1_05"
+ },
+ "FSFLFDiff": {
+  "value": 0.004818800417512121,
+  "source": "mean diff FuzzySynergy-FuzzyLogit-f1_05"
+ },
+ "FSFLMP": {
+  "value": 0.017312347888946533,
+  "source": "wilcoxon FuzzySynergy-FuzzyLogit-mcc_05"
+ },
+ "FSFLMDiff": {
+  "value": 0.008725865202025649,
+  "source": "mean diff FuzzySynergy-FuzzyLogit-mcc_05"
+ },
+ "FSAFP": {
+  "value": 0.7309892177581787,
+  "source": "wilcoxon FuzzySynergy-V3B-f1_05"
+ },
+ "FSAFDiff": {
+  "value": 6.186482119328587e-05,
+  "source": "mean diff FuzzySynergy-V3B-f1_05"
+ },
+ "CATAUCP": {
+  "value": 0.42652824883677154,
+  "source": "wilcoxon V3A-FuzzyGAM-auc"
+ },
+ "CATAUCDiff": {
+  "value": 0.00022924637911184932,
+  "source": "mean diff V3A-FuzzyGAM-auc"
+ },
+ "CompAus": {
+  "value": -0.006443341604631891,
+  "source": "compression B-A australian"
+ },
+ "CompLend": {
+  "value": -0.007706332929411919,
+  "source": "compression B-A lending"
+ },
+ "CompChina": {
+  "value": -0.004104153188522197,
+  "source": "compression B-A chinese"
+ },
+ "CompDef": {
+  "value": -0.037026689749370734,
+  "source": "compression B-A default"
+ },
+ "CompGmsc": {
+  "value": -0.004474761754601819,
+  "source": "compression B-A gmsc"
+ },
+ "CompBA": {
+  "value": -0.011951055845307867,
+  "source": "equal-weight B-A"
+ },
+ "CompCA": {
+  "value": -0.09826553946831873,
+  "source": "equal-weight C-A"
+ }
+}

@@ -1,0 +1,42 @@
+{
+  "status": "completed",
+  "timestamp": "2026-12-11T04:25:00+08:00",
+  "main": {
+    "ok": 25,
+    "expected": 25,
+    "errors": 0
+  },
+  "ablations": {
+    "k": {
+      "ok": 120,
+      "expected": 120
+    },
+    "m": {
+      "ok": 120,
+      "expected": 120
+    },
+    "Mint": {
+      "ok": 120,
+      "expected": 120
+    }
+  },
+  "delivery": {
+    "runs_csv_rows": 2375,
+    "prediction_files": 45,
+    "curve_files": 6,
+    "ablation_csvs": 3,
+    "summary_runs": 125,
+    "models": 19,
+    "integrity_pass": true,
+    "integrity_issues": 0,
+    "integrity_warnings": 0
+  },
+  "results_v2_untouched": true,
+  "reports": [
+    "M0_完成报告.md",
+    "results_v3/README_data_dictionary.md",
+    "results_v3/manifest.json",
+    "results_v3/summary.json"
+  ],
+  "shutdown": "scheduled after completion"
+}

@@ -1,0 +1,12 @@
+{
+  "files": 125,
+  "expected_files": 125,
+  "m0_score_arrays": 1590,
+  "arm_score_arrays": 500,
+  "truth_arrays": 250,
+  "missing_m0_scores": [],
+  "notes": [
+    "Archived v2 runs saved full test/validation scores for fold 0 only; for archived folds != 0 the npz contains the V3-A/V3-B scores and truth but no M0 model scores (documented, not an error).",
+    "gmsc has full M0 scores for all 25 folds plus V3-A/V3-B."
+  ]
+}

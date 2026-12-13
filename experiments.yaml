@@ -1,0 +1,70 @@
+version: 1
+status: design_draft
+executor: DeepSeek
+protocol:
+  datasets: [australian, lending, chinese, default, gmsc]
+  seeds: [0, 1, 2, 3, 4]
+  folds: [0, 1, 2, 3, 4]
+  split_function: data_v2.make_splits
+  preprocessing: fit_on_train_only
+  primary_metric: auc
+  secondary_metric: mcc_tau
+  thresholds: [0.5, val_mcc_optimal]
+  workers_max: 10
+  threads_per_worker: 1
+outputs:
+  root: results_v3
+  reuse_read_only: results_v2
+  atomic_checkpoints: true
+  retry_error_tasks: true
+  save_predictions: true
+  save_curves_for: {seed: 0, fold: 0}
+  separate_protocol_fingerprints: true
+m0:
+  prerequisites: [checkpoint_restart_test, missing_key_test, preprocessing_equivalence_on_archived_inputs, freeze_gmsc_rule]
+  main: {datasets: [gmsc], methods_from: config.ALL_METHODS, expected_splits: 25, estimator_version: historical_v2}
+  ablations:
+    datasets: [australian, lending, chinese, default, gmsc]
+    seeds: [0, 1]
+    folds: [0, 2]
+    grids_from: config.ABLATION
+    modes: [k, m, M]
+    output_ids: [k, m, Mint]
+    expected_split_mode_keys: 60
+  audit: {expected_splits_total: 125, expected_model_rows: 2375, require_unique_successes: true}
+m1:
+  prerequisites: [m0_audit, typed_feature_dictionary, exact_linear_endpoint_test]
+  controls: [FuzzyLogit, FuzzyGAM, FuzzySynergy, RF, GBDT]
+  match_control_preprocessing_and_solver: true
+  arms:
+    - id: V3A
+      base: FuzzyGAM
+      categorical_basis: ridge_contrasts
+      unknown_category_effect: 0
+      primary_comparator: FuzzyGAM
+    - id: V3B
+      base: FuzzyGAM
+      knots_candidates: [3, 5]
+      lambda_grid_from: config.LAM_GRID
+      include_exact_linear_candidate: true
+      nonlinear_rank_total_cap: floor(n_positive_train / 10)
+      select: smallest_rank_within_one_se_of_best_validation_auc
+      tie_break: largest_lambda
+      primary_comparator: FuzzyLogit
+    - id: V3C
+      base: FuzzySynergy
+      changes: [V3A_basis, V3B_complexity, categorical_safe_resampling]
+      primary_comparator: FuzzySynergy
+  expected_new_arm_rows: 375
+m2:
+  sampling_factorial: {sampling: [none, smote_dsr, kmm], structure: [linear, gam], estimate_separately: true}
+  full_svm_sensitivity: {dataset: default, seed: 0, fold: 0, comparison: capped_svm_same_split}
+  optional_after_primary: [component_ablation, monotonicity, calibration]
+statistics:
+  block: [dataset, fold]
+  average_over: seed
+  primary_contrasts: [V3A-FuzzyGAM, V3B-FuzzyLogit, V3C-FuzzySynergy]
+  primary_test: paired_wilcoxon_holm
+  ranks: friedman_nemenyi
+  sample_size_interaction: exploratory_dataset_level
+  holdout_dataset_for_direction: gmsc

@@ -1,0 +1,12 @@
+{
+  "pass": true,
+  "returncode": 0,
+  "produced": {
+    "runs.csv": true,
+    "summary.json": true,
+    "manifest.json": true,
+    "README_data_dictionary.md": true,
+    "runs_rows": 2375
+  },
+  "stdout_tail": "[export] checkpoint integrity passed (0 issues)\n{\n  \"checkpoint_pass\": true,\n  \"delivery_pass\": true,\n  \"issues\": [],\n  \"warnings\": []\n}\n[export] ALL DONE: 2375 run rows, summary.json, manifest.json\n"
+}

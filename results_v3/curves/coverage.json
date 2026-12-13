@@ -1,0 +1,35 @@
+{
+  "written": [
+    "FuzzyLogit__gmsc__s0__f0",
+    "FuzzyGAM__gmsc__s0__f0",
+    "FuzzyAdaptive__gmsc__s0__f0",
+    "FuzzyGA2M__gmsc__s0__f0",
+    "FuzzySynergy__gmsc__s0__f0",
+    "FuzzyCost__gmsc__s0__f0",
+    "V3B__australian__s0__f0",
+    "V3B__lending__s0__f0",
+    "V3B__chinese__s0__f0",
+    "V3B__gmsc__s0__f0"
+  ],
+  "expected": [
+    "FuzzyLogit",
+    "FuzzyGAM",
+    "FuzzyAdaptive",
+    "FuzzyGA2M",
+    "FuzzySynergy",
+    "FuzzyCost",
+    "V3A__australian__s0__f0",
+    "V3A__lending__s0__f0",
+    "V3A__chinese__s0__f0",
+    "V3A__default__s0__f0",
+    "V3A__gmsc__s0__f0",
+    "V3B__australian__s0__f0",
+    "V3B__lending__s0__f0",
+    "V3B__chinese__s0__f0",
+    "V3B__default__s0__f0",
+    "V3B__gmsc__s0__f0"
+  ],
+  "notes": [
+    "M0 curves are gmsc seed 0 / fold 0 only; V3-A/B curves cover all five datasets at seed 0 / fold 0."
+  ]
+}

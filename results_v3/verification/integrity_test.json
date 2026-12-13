@@ -1,0 +1,30 @@
+{
+  "pass": true,
+  "timestamp": "2026-12-10T11:33:48",
+  "tests": {
+    "missing_model_detected": {
+      "pass": true,
+      "valid_row_ok": true,
+      "valid_row_issues": [],
+      "missing_model_rejected": true,
+      "issues_sample": [
+        "unit: missing model FuzzySynergy"
+      ]
+    },
+    "duplicate_split_detected": {
+      "pass": true,
+      "issues_sample": [
+        "duplicate main split ('australian', 0, 0)",
+        "main rows missing 124 splits: [('australian', 0, 1), ('australian', 0, 2), ('australian', 0, 3), ('australian', 0, 4), ('australian', 1, 0)]"
+      ]
+    },
+    "refuse_publish_when_incomplete": {
+      "pass": true,
+      "returncode": 1,
+      "runs_csv_created": false,
+      "stdout_tail": "oints\",\n  \"issues\": [\n    \"missing verification/preprocessing_equivalence.json\",\n    \"main rows missing 125 splits: [('australian', 0, 0), ('australian', 0, 1), ('australian', 0, 2), ('australian', 0, 3), ('australian', 0, 4)]\",\n    \"main rows missing 25 splits: [('gmsc', 0, 0), ('gmsc', 0, 1), ('gmsc', 0, 2), ('gmsc', 0, 3), ('gmsc', 0, 4)]\"\n  ]\n}\nREFUSING TO PUBLISH: checkpoint integrity failed\n"
+    }
+  },
+  "issues": [],
+  "elapsed_s": 5.3
+}

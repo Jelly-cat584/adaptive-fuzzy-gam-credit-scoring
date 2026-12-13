@@ -1,0 +1,76 @@
+# Ignore everything by default; explicitly allow only core v2/v3 code and audited results
+*
+!/.gitignore
+!/README.md
+!/experiments.yaml
+!/run_all.sh
+!/run_post.sh
+!/复现说明_v2.md
+
+# Core source code
+!/src_v2/
+!/src_v2/**
+
+# Post-hoc probability calibration results (125 splits + 45 matched)
+!/calibration_m1/
+!/calibration_m1/**
+
+# Audited v3 results, arms (for structure-selection audit), and raw test predictions
+!/results_v3/
+!/results_v3/runs.csv
+!/results_v3/summary.json
+!/results_v3/integrity.json
+!/results_v3/manifest.json
+!/results_v3/STATUS.json
+!/results_v3/STATUS_M1.json
+!/results_v3/M1_结论数据.json
+!/results_v3/README_data_dictionary.md
+!/results_v3/abl_*_v3.pkl
+!/results_v3/abl_*_v3.status.json
+!/results_v3/ablations/
+!/results_v3/ablations/**
+!/results_v3/curves/
+!/results_v3/curves/**
+!/results_v3/verification/
+!/results_v3/verification/**
+!/results_v3/arms/
+!/results_v3/arms/A_v3.pkl
+!/results_v3/arms/A_v3.status.json
+!/results_v3/arms/B_v3.pkl
+!/results_v3/arms/B_v3.status.json
+!/results_v3/arms/V3A_v3.status.json
+!/results_v3/arms/V3B_v3.status.json
+!/results_v3/predictions/
+!/results_v3/predictions/**
+
+# Paper v4 derivation, figure/table generation, and 35-item audit scripts + derived data
+!/paper_v4/
+!/paper_v4/README.md
+!/paper_v4/数字审计清单.md
+!/paper_v4/scripts/
+!/paper_v4/scripts/**
+!/paper_v4/data/
+!/paper_v4/data/**
+
+# 4-variable feature compression (dim_reduction) code and summary results
+!/dim_reduction/
+!/dim_reduction/*.py
+!/dim_reduction/README.md
+!/dim_reduction/tables/
+!/dim_reduction/tables/**
+!/dim_reduction/results/
+!/dim_reduction/results/per_fold.csv
+!/dim_reduction/results/summary.json
+!/dim_reduction/results/timing.json
+!/dim_reduction/round3/
+!/dim_reduction/round3/results/
+!/dim_reduction/round3/results/*.json
+!/dim_reduction/round3/results/*.csv
+
+# Exclude caches, debug logs, and OS metadata inside allowlisted folders
+**/__pycache__/
+**/*.pyc
+**/.DS_Store
+**/Thumbs.db
+results_v3/verification/_arm_k_test/
+results_v3/verification/_dbg_*.log

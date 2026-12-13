@@ -1,0 +1,938 @@
+{
+  "timestamp": "2026-12-11T15:30:33+00:00",
+  "git_commit": "unknown",
+  "config_hash": "2384b3dc52dc78802c4b0a0cc417b8216622e709b8749938af5826dd647408b1",
+  "source_sha256": {
+    "config.py": "2384b3dc52dc78802c4b0a0cc417b8216622e709b8749938af5826dd647408b1",
+    "data_v2.py": "fb5900eae366e8f59b826c059b176e7e25d225dba27f99e89463bb6a594146ac",
+    "fuzzy_lib_v2.py": "423361f95bbdfb9ef52ac6142bb0669505f916b2c73dae9ff86b04a4068b6509",
+    "models_v2.py": "834f4e0146d5be5919ef651f81417a99e40de879f25d2347b5d0faa06cf77e07",
+    "run_experiments_v2.py": "2ea7f3a5046a411f1c8f5af8a1376ecf2ecfd8af9c57165344bf0930934bdcf6"
+  },
+  "v3_source_sha256": {
+    "v3_lib.py": "ca762174cec1c160a99df75ee30b9e72770ac0ddad7c0fbb0c52e7db69e78275",
+    "field_dictionary_v3.py": "ca22db728a14e5f75d30a4a8b4e5eaf9d104447f5c319e35bc2069d16e79c955",
+    "run_arms_v3.py": "8d64d986bc20fb7320329f982943b8dff65f3506482f47a7abb83ab43875f8c4"
+  },
+  "python": "3.14.6 | packaged by Anaconda, Inc. | (main, Jul  9 2026, 14:29:05) [MSC v.1942 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "packages": {
+    "numpy": "2.4.6",
+    "sklearn": "1.9.0",
+    "pandas": "3.0.3",
+    "scipy": "1.18.0",
+    "joblib": "1.5.3",
+    "imblearn": "0.14.2"
+  },
+  "datasets": [
+    "australian",
+    "lending",
+    "chinese",
+    "default",
+    "gmsc"
+  ],
+  "dataset_info": {
+    "australian": {
+      "name": "australian",
+      "label": "Australian",
+      "n": 690,
+      "d": 14,
+      "pos": 307,
+      "neg": 383,
+      "ir": 1.247557003257329,
+      "cols": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6",
+        "A7",
+        "A8",
+        "A9",
+        "A10",
+        "A11",
+        "A12",
+        "A13",
+        "A14"
+      ],
+      "n_missing": 0,
+      "n_rows_with_missing": 0
+    },
+    "lending": {
+      "name": "lending",
+      "label": "Lending Club",
+      "n": 9578,
+      "d": 12,
+      "pos": 1533,
+      "neg": 8045,
+      "ir": 5.247879973907371,
+      "cols": [
+        "credit.policy",
+        "int.rate",
+        "installment",
+        "log.annual.inc",
+        "dti",
+        "fico",
+        "days.with.cr.line",
+        "revol.bal",
+        "revol.util",
+        "inq.last.6mths",
+        "delinq.2yrs",
+        "pub.rec"
+      ],
+      "n_missing": 0,
+      "n_rows_with_missing": 0
+    },
+    "chinese": {
+      "name": "chinese",
+      "label": "Chinese Personal Loan",
+      "n": 10000,
+      "d": 30,
+      "pos": 1683,
+      "neg": 8317,
+      "ir": 4.941770647653001,
+      "cols": [
+        "total_loan",
+        "year_of_loan",
+        "interest",
+        "monthly_payment",
+        "house_exist",
+        "censor_status",
+        "use",
+        "post_code",
+        "region",
+        "debt_loan_ratio",
+        "del_in_18month",
+        "scoring_low",
+        "scoring_high",
+        "known_outstanding_loan",
+        "known_dero",
+        "pub_dero_bankrup",
+        "recircle_b",
+        "recircle_u",
+        "initial_list_status",
+        "app_type",
+        "title",
+        "policy_code",
+        "f0",
+        "f1",
+        "f2",
+        "f3",
+        "f4",
+        "early_return",
+        "early_return_amount",
+        "early_return_amount_3mon"
+      ],
+      "n_missing": 0,
+      "n_rows_with_missing": 0
+    },
+    "default": {
+      "name": "default",
+      "label": "Default of Credit Card",
+      "n": 30000,
+      "d": 23,
+      "pos": 6636,
+      "neg": 23364,
+      "ir": 3.5207956600361663,
+      "cols": [
+        "LIMIT_BAL",
+        "SEX",
+        "EDUCATION",
+        "MARRIAGE",
+        "AGE",
+        "PAY_0",
+        "PAY_2",
+        "PAY_3",
+        "PAY_4",
+        "PAY_5",
+        "PAY_6",
+        "BILL_AMT1",
+        "BILL_AMT2",
+        "BILL_AMT3",
+        "BILL_AMT4",
+        "BILL_AMT5",
+        "BILL_AMT6",
+        "PAY_AMT1",
+        "PAY_AMT2",
+        "PAY_AMT3",
+        "PAY_AMT4",
+        "PAY_AMT5",
+        "PAY_AMT6"
+      ],
+      "n_missing": 0,
+      "n_rows_with_missing": 0
+    },
+    "gmsc": {
+      "name": "gmsc",
+      "label": "Give Me Some Credit",
+      "n": 150000,
+      "d": 10,
+      "pos": 10026,
+      "neg": 139974,
+      "ir": 13.961101137043686,
+      "cols": [
+        "RevolvingUtilizationOfUnsecuredLines",
+        "age",
+        "NumberOfTime30-59DaysPastDueNotWorse",
+        "DebtRatio",
+        "MonthlyIncome",
+        "NumberOfOpenCreditLinesAndLoans",
+        "NumberOfTimes90DaysLate",
+        "NumberRealEstateLoansOrLines",
+        "NumberOfTime60-89DaysPastDueNotWorse",
+        "NumberOfDependents"
+      ],
+      "n_missing": 33655,
+      "n_rows_with_missing": 29731
+    }
+  },
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "folds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "models": [
+    "LR",
+    "LDA",
+    "KNN",
+    "DT",
+    "SVM",
+    "BP",
+    "RF",
+    "AdaBoost",
+    "GBDT",
+    "XGBoost",
+    "LR_balanced",
+    "RF_balanced",
+    "XGB_balanced",
+    "FuzzyLogit",
+    "FuzzyGAM",
+    "FuzzyAdaptive",
+    "FuzzyGA2M",
+    "FuzzySynergy",
+    "FuzzyCost",
+    "V3A",
+    "V3B"
+  ],
+  "protocol": {
+    "split": "stratified 8:1:1, 5 folds",
+    "preprocessing": "train-fold imputation/winsorisation/standardisation",
+    "imputation": "column mean fitted on the training fold only",
+    "archived_reuse": "4 archived datasets reused read-only after element-wise preprocessing equivalence proof"
+  },
+  "tasks_expected": 125,
+  "tasks_completed": 125,
+  "tasks_missing": [],
+  "arms": [
+    "V3A",
+    "V3B"
+  ],
+  "arm_tasks_expected": 250,
+  "arm_tasks_completed": 250,
+  "new_main_tasks": 25,
+  "reused_main_tasks": 100,
+  "run_rows": 2625,
+  "ablation_value_rows": {
+    "k": {
+      "output_id": "k",
+      "rows": 120,
+      "ok": 120
+    },
+    "m": {
+      "output_id": "m",
+      "rows": 120,
+      "ok": 120
+    },
+    "Mint": {
+      "output_id": "Mint",
+      "rows": 120,
+      "ok": 120
+    },
+    "lam": {
+      "output_id": "lam",
+      "rows": 160,
+      "ok": 160,
+      "gmsc_protocol": "trainfold_impute_v3",
+      "other_datasets": "archived_v2_global_impute"
+    },
+    "tauw": {
+      "output_id": "tauw",
+      "rows": 140,
+      "ok": 140,
+      "gmsc_protocol": "trainfold_impute_v3",
+      "other_datasets": "archived_v2_global_impute"
+    }
+  },
+  "predictions": {
+    "files": 125,
+    "expected_files": 125,
+    "m0_score_arrays": 1590,
+    "arm_score_arrays": 500,
+    "truth_arrays": 250,
+    "missing_m0_scores": [],
+    "notes": [
+      "Archived v2 runs saved full test/validation scores for fold 0 only; for archived folds != 0 the npz contains the V3-A/V3-B scores and truth but no M0 model scores (documented, not an error).",
+      "gmsc has full M0 scores for all 25 folds plus V3-A/V3-B."
+    ]
+  },
+  "curves": {
+    "written": [
+      "FuzzyLogit__gmsc__s0__f0",
+      "FuzzyGAM__gmsc__s0__f0",
+      "FuzzyAdaptive__gmsc__s0__f0",
+      "FuzzyGA2M__gmsc__s0__f0",
+      "FuzzySynergy__gmsc__s0__f0",
+      "FuzzyCost__gmsc__s0__f0",
+      "V3B__australian__s0__f0",
+      "V3B__lending__s0__f0",
+      "V3B__chinese__s0__f0",
+      "V3B__gmsc__s0__f0"
+    ],
+    "expected": [
+      "FuzzyLogit",
+      "FuzzyGAM",
+      "FuzzyAdaptive",
+      "FuzzyGA2M",
+      "FuzzySynergy",
+      "FuzzyCost",
+      "V3A__australian__s0__f0",
+      "V3A__lending__s0__f0",
+      "V3A__chinese__s0__f0",
+      "V3A__default__s0__f0",
+      "V3A__gmsc__s0__f0",
+      "V3B__australian__s0__f0",
+      "V3B__lending__s0__f0",
+      "V3B__chinese__s0__f0",
+      "V3B__default__s0__f0",
+      "V3B__gmsc__s0__f0"
+    ],
+    "notes": [
+      "M0 curves are gmsc seed 0 / fold 0 only; V3-A/B curves cover all five datasets at seed 0 / fold 0."
+    ]
+  },
+  "verification": {
+    "preprocessing_equivalence.json": {
+      "pass": true,
+      "timestamp": "2026-12-10T11:28:08",
+      "protocol_old": "legacy_global_mean_winsor_z_v0",
+      "protocol_new": "trainfold_mean_winsor_z_v1",
+      "n_splits_checked": 100,
+      "max_abs_diff": 0.0,
+      "datasets": {
+        "australian": {
+          "n_splits": 25,
+          "max_abs_diff": 0.0,
+          "n_missing_raw": 0
+        },
+        "lending": {
+          "n_splits": 25,
+          "max_abs_diff": 0.0,
+          "n_missing_raw": 0
+        },
+        "chinese": {
+          "n_splits": 25,
+          "max_abs_diff": 0.0,
+          "n_missing_raw": 0
+        },
+        "default": {
+          "n_splits": 25,
+          "max_abs_diff": 0.0,
+          "n_missing_raw": 0
+        }
+      },
+      "gmsc": {
+        "n_missing_raw": 33655,
+        "n_rows_with_missing": 29731,
+        "per_fold": [
+          {
+            "seed": 0,
+            "fold": 0,
+            "impute_fit_on_train": true,
+            "no_nan_after_transform": true,
+            "manual_transform_equal": true,
+            "max_abs_diff_impute_vs_global": 7.365102773176659,
+            "max_abs_diff_val_vs_legacy": 0.001439989964054443
+          },
+          {
+            "seed": 0,
+            "fold": 1,
+            "impute_fit_on_train": true,
+            "no_nan_after_transform": true,
+            "manual_transform_equal": true,
+            "max_abs_diff_impute_vs_global": 1.5202651056297327,
+            "max_abs_diff_val_vs_legacy": 0.001017355198655867
+          },
+          {
+            "seed": 0,
+            "fold": 2,
+            "impute_fit_on_train": true,
+            "no_nan_after_transform": true,
+            "manual_transform_equal": true,
+            "max_abs_diff_impute_vs_global": 9.83629133492559,
+            "max_abs_diff_val_vs_legacy": 0.0019096559926144244
+          },
+          {
+            "seed": 0,
+            "fold": 3,
+            "impute_fit_on_train": true,
+            "no_nan_after_transform": true,
+            "manual_transform_equal": true,
+            "max_abs_diff_impute_vs_global": 16.441377758229464,
+            "max_abs_diff_val_vs_legacy": 0.00319643037031625
+          },
+          {
+            "seed": 0,
+            "fold": 4,
+            "impute_fit_on_train": true,
+            "no_nan_after_transform": true,
+            "manual_transform_equal": true,
+            "max_abs_diff_impute_vs_global": 12.44332675264377,
+            "max_abs_diff_val_vs_legacy": 0.0024261923065519025
+          },
+          {
+            "seed": 1,
+            "fold": 0,
+            "impute_fit_on_train": true,
+            "no_nan_after_transform": true,
+            "manual_transform_equal": true,
+            "max_abs_diff_impute_vs_global": 16.97016269024698,
+            "max_abs_diff_val_vs_legacy": 0.0032984503697209427
+          },
+          {
+            "seed": 1,
+            "fold": 1,
+            "impute_fit_on_train": true,
+            "no_nan_after_transform": true,
+            "manual_transform_equal": true,
+            "max_abs_diff_impute_vs_global": 2.212703047378909,
+            "max_abs_diff_val_vs_legacy": 0.0011540718590687536
+          },
+          {
+            "seed": 1,
+            "fold": 2,
+            "impute_fit_on_train": true,
+            "no_nan_after_transform": true,
+            "manual_transform_equal": true,
+            "max_abs_diff_impute_vs_global": 4.364906713317396,
+            "max_abs_diff_val_vs_legacy": 0.0008460960944145779
+          },
+          {
+            "seed": 1,
+            "fold": 3,
+            "impute_fit_on_train": true,
+            "no_nan_after_transform": true,
+            "manual_transform_equal": true,
+            "max_abs_diff_impute_vs_global": 12.421239471651461,
+            "max_abs_diff_val_vs_legacy": 0.0024179237663043557
+          },
+          {
+            "seed": 1,
+            "fold": 4,
+            "impute_fit_on_train": true,
+            "no_nan_after_transform": true,
+            "manual_transform_equal": true,
+            "max_abs_diff_impute_vs_global": 3.240925299263381,
+            "max_abs_diff_val_vs_legacy": 0.002370143964525896
+          },
+          {
+            "seed": 2,
+            "fold": 0,
+            "impute_fit_on_train": true,
+            "no_nan_after_transform": true,
+            "manual_transform_equal": true,
+            "max_abs_diff_impute_vs_global": 3.5127526525648136,
+            "max_abs_diff_val_vs_legacy": 0.0014130852390595741
+          },
+          {
+            "seed": 2,
+            "fold": 1,
+            "impute_fit_on_train": true,
+            "no_nan_after_transform": true,
+            "manual_transform_equal": true,
+            "max_abs_diff_impute_vs_global": 15.384430140757104,
+            "max_abs_diff_val_vs_legacy": 0.002991429639082617
+          },
+          {
+            "seed": 2,
+            "fold": 2,
+            "impute_fit_on_train": true,
+            "no_nan_after_transform": true,
+            "manual_transform_equal": true,
+            "max_abs_diff_impute_vs_global": 14.034849152904826,
+            "max_abs_diff_val_vs_legacy": 0.0027321227415764704
+          },
+          {
+            "seed": 2,
+            "fold": 3,
+            "impute_fit_on_train": true,
+            "no_nan_after_transform": true,
+            "manual_transform_equal": true,
+            "max_abs_diff_impute_vs_global": 10.20359118363831,
+            "max_abs_diff_val_vs_legacy": 0.001982362656192234
+          },
+          {
+            "seed": 2,
+            "fold": 4,
+            "impute_fit_on_train": true,
+            "no_nan_after_transform": true,
+            "manual_transform_equal": true,
+            "max_abs_diff_impute_vs_global": 12.374157783615374,
+            "max_abs_diff_val_vs_legacy": 0.002410131557157101
+          },
+          {
+            "seed": 3,
+            "fold": 0,
+            "impute_fit_on_train": true,
+            "no_nan_after_transform": true,
+            "manual_transform_equal": true,
+            "max_abs_diff_impute_vs_global": 17.191706669350424,
+            "max_abs_diff_val_vs_legacy": 0.0033441209205123668
+          },
+          {
+            "seed": 3,
+            "fold": 1,
+            "impute_fit_on_train": true,
+            "no_nan_after_transform": true,
+            "manual_transform_equal": true,
+            "max_abs_diff_impute_vs_global": 8.972770899529678,
+            "max_abs_diff_val_vs_legacy": 0.001734836334092306
+          },
+          {
+            "seed": 3,
+            "fold": 2,
+            "impute_fit_on_train": true,
+            "no_nan_after_transform": true,
+            "manual_transform_equal": true,
+            "max_abs_diff_impute_vs_global": 23.206937723316514,
+            "max_abs_diff_val_vs_legacy": 0.004536291691142232
+          },
+          {
+            "seed": 3,
+            "fold": 3,
+            "impute_fit_on_train": true,
+            "no_nan_after_transform": true,
+            "manual_transform_equal": true,
+            "max_abs_diff_impute_vs_global": 12.360536804053481,
+            "max_abs_diff_val_vs_legacy": 0.0024195907347559914
+          },
+          {
+            "seed": 3,
+            "fold": 4,
+            "impute_fit_on_train": true,
+            "no_nan_after_transform": true,
+            "manual_transform_equal": true,
+            "max_abs_diff_impute_vs_global": 15.349743257199407,
+            "max_abs_diff_val_vs_legacy": 0.0029860160225473956
+          },
+          {
+            "seed": 4,
+            "fold": 0,
+            "impute_fit_on_train": true,
+            "no_nan_after_transform": true,
+            "manual_transform_equal": true,
+            "max_abs_diff_impute_vs_global": 24.369815260607538,
+            "max_abs_diff_val_vs_legacy": 0.004736516140397738
+          },
+          {
+            "seed": 4,
+            "fold": 1,
+            "impute_fit_on_train": true,
+            "no_nan_after_transform": true,
+            "manual_transform_equal": true,
+            "max_abs_diff_impute_vs_global": 18.051592586657534,
+            "max_abs_diff_val_vs_legacy": 0.0035189672311037035
+          },
+          {
+            "seed": 4,
+            "fold": 2,
+            "impute_fit_on_train": true,
+            "no_nan_after_transform": true,
+            "manual_transform_equal": true,
+            "max_abs_diff_impute_vs_global": 5.360914095040243,
+            "max_abs_diff_val_vs_legacy": 0.0013034717017819772
+          },
+          {
+            "seed": 4,
+            "fold": 3,
+            "impute_fit_on_train": true,
+            "no_nan_after_transform": true,
+            "manual_transform_equal": true,
+            "max_abs_diff_impute_vs_global": 25.032446863056975,
+            "max_abs_diff_val_vs_legacy": 0.004922022966582118
+          },
+          {
+            "seed": 4,
+            "fold": 4,
+            "impute_fit_on_train": true,
+            "no_nan_after_transform": true,
+            "manual_transform_equal": true,
+            "max_abs_diff_impute_vs_global": 24.039954310539542,
+            "max_abs_diff_val_vs_legacy": 0.004673362342326889
+          }
+        ],
+        "max_abs_diff_trainfold_vs_legacy": 0.004922022966582118,
+        "imputation_active": true
+      },
+      "gmsc_imputation_active": true,
+      "issues": [],
+      "elapsed_s": 11.9
+    },
+    "resume_test.json": {
+      "pass": true,
+      "timestamp": "2026-12-10T11:28:20",
+      "tests": {
+        "reference_run": {
+          "pass": true,
+          "returncode": 0,
+          "elapsed_s": 55.7,
+          "auc_mismatches": []
+        },
+        "interruption_resume": {
+          "pass": true,
+          "interrupted_returncode": 3,
+          "checkpoints_after_interrupt": 1,
+          "resume_returncode": 0,
+          "checkpoints_after_resume": 2,
+          "results_equal_to_reference": true
+        },
+        "skip_completed": {
+          "pass": true,
+          "returncode": 0,
+          "checkpoint_mtime_unchanged": true,
+          "stdout_tail": ", 0], [2, 1], [2, 2], [2, 3], [2, 4], [3, 0], [3, 1], [3, 2], [3, 3], [3, 4], [4, 0], [4, 1], [4, 2], [4, 3], [4, 4]], 'errors': [], 'assembled': 'D:\\\\AI\\\\clawsgo\\\\project-20261206-1\\\\results_v3\\\\verification\\\\_p0_resume_interrupt\\\\main_australian_v3.pkl', 'timestamp': '2026-12-10T03:30:16+00:00'}]\n"
+        },
+        "missing_checkpoint": {
+          "pass": true,
+          "returncode": 0,
+          "recomputed_fold1": true,
+          "fold0_untouched": true
+        },
+        "stale_fingerprint": {
+          "pass": true,
+          "returncode": 0,
+          "digest_restored": true
+        },
+        "corrupt_checkpoint": {
+          "pass": true,
+          "returncode": 0
+        },
+        "error_retry": {
+          "pass": true,
+          "returncode": 0,
+          "status": "ok",
+          "attempts": 2
+        },
+        "ablation_resume_equivalence": {
+          "pass": true,
+          "interrupted_returncode": 3,
+          "checkpoints_after_interrupt": 2,
+          "resume_returncode": 0,
+          "checkpoints_after_resume": 6,
+          "v2_auc_mismatches": []
+        }
+      },
+      "issues": [],
+      "elapsed_s": 327.6
+    },
+    "p0_summary.json": {
+      "timestamp": "2026-12-10T11:33:53",
+      "pass": true,
+      "preprocessing": true,
+      "resume": true,
+      "integrity_gate": true,
+      "elapsed_s": 344.9,
+      "reports": {
+        "preprocessing": "results_v3/verification/preprocessing_equivalence.json",
+        "resume": "results_v3/verification/resume_test.json",
+        "integrity": "results_v3/verification/integrity_test.json"
+      }
+    },
+    "v3_ab_verification.json": {
+      "timestamp": "2026-12-11T23:27:05",
+      "pass": true,
+      "issues": [],
+      "checks": {
+        "field_dictionary_australian": {
+          "pass": true,
+          "detail": {
+            "nominal": [
+              "A1",
+              "A4",
+              "A5",
+              "A6",
+              "A8",
+              "A9",
+              "A11",
+              "A12"
+            ],
+            "source": "UCI Statlog Australian Credit Approval; data/australian.dat"
+          }
+        },
+        "field_dictionary_lending": {
+          "pass": true,
+          "detail": {
+            "nominal": [],
+            "source": "Lending Club 2007-2011 subset, paper_repo loan_data.csv"
+          }
+        },
+        "field_dictionary_chinese": {
+          "pass": true,
+          "detail": {
+            "nominal": [
+              "house_exist",
+              "censor_status",
+              "use",
+              "post_code",
+              "region",
+              "initial_list_status",
+              "app_type",
+              "title",
+              "f1"
+            ],
+            "source": "paper_repo Chinese_imputed.csv (upstream imputed, no codebook in repository)"
+          }
+        },
+        "field_dictionary_default": {
+          "pass": true,
+          "detail": {
+            "nominal": [
+              "SEX",
+              "EDUCATION",
+              "MARRIAGE"
+            ],
+            "source": "UCI Default of Credit Card Clients codebook"
+          }
+        },
+        "field_dictionary_gmsc": {
+          "pass": true,
+          "detail": {
+            "nominal": [],
+            "source": "Kaggle Give Me Some Credit; delinquency 96/98 are special codes documented by the competition"
+          }
+        },
+        "smote_categories_legal": {
+          "pass": true,
+          "detail": {
+            "n_sets": 4,
+            "categorical_idx": [
+              4,
+              5,
+              6,
+              7,
+              8,
+              18,
+              19,
+              20,
+              23
+            ]
+          }
+        },
+        "v3a_category_kinds": {
+          "pass": true,
+          "detail": {
+            "positions": [
+              4,
+              5,
+              6,
+              7,
+              8,
+              18,
+              19,
+              20,
+              22
+            ],
+            "kinds": [
+              "category",
+              "category",
+              "category",
+              "category",
+              "category",
+              "category",
+              "category",
+              "category",
+              "category"
+            ]
+          }
+        },
+        "v3a_unseen_category_zero_effect": {
+          "pass": true,
+          "detail": {
+            "feature": 4
+          }
+        },
+        "v3a_train_centered": {
+          "pass": true
+        },
+        "v3a_predict_finite": {
+          "pass": true
+        },
+        "v3a_no_cat_equals_fuzzygam": {
+          "pass": true,
+          "detail": {
+            "max_abs_diff": 0.0
+          }
+        },
+        "v3b_linear_endpoint_equals_fuzzylogit": {
+          "pass": true,
+          "detail": {
+            "max_abs_diff": 0.0
+          }
+        },
+        "v3b_orthogonal_to_linear": {
+          "pass": true,
+          "detail": {
+            "numeric_blocks": 19,
+            "orthogonal": 19
+          }
+        },
+        "v3b_rank_caps_respected": {
+          "pass": true,
+          "detail": {
+            "per_feature_cap": 27,
+            "total_rank": 90,
+            "total_cap": 530
+          }
+        },
+        "v3b_total_cap_within_epv": {
+          "pass": true,
+          "detail": {
+            "total_rank": 90,
+            "cap": 530,
+            "E": 5308
+          }
+        },
+        "v3b_nonlinear_shrinks": {
+          "pass": true,
+          "detail": {
+            "l1_at_lam_0.03": 39.34975659025343,
+            "l1_at_lam_30": 33.81280458280547
+          }
+        },
+        "v3b_rank_plans_valid": {
+          "pass": true,
+          "detail": {
+            "plans": [
+              [
+                "australian",
+                3,
+                true,
+                246,
+                8,
+                24,
+                3
+              ],
+              [
+                "australian",
+                5,
+                true,
+                246,
+                8,
+                24,
+                3
+              ],
+              [
+                "lending",
+                3,
+                true,
+                1226,
+                9,
+                122,
+                13
+              ],
+              [
+                "lending",
+                5,
+                true,
+                1226,
+                9,
+                122,
+                13
+              ],
+              [
+                "chinese",
+                3,
+                true,
+                1347,
+                21,
+                134,
+                6
+              ],
+              [
+                "chinese",
+                5,
+                true,
+                1347,
+                21,
+                134,
+                6
+              ],
+              [
+                "default",
+                3,
+                true,
+                5308,
+                19,
+                530,
+                27
+              ],
+              [
+                "default",
+                5,
+                true,
+                5308,
+                19,
+                530,
+                27
+              ]
+            ]
+          }
+        },
+        "v3b_selection_valid": {
+          "pass": true,
+          "detail": {
+            "kind": "linear",
+            "K": 0,
+            "lam": 1000000.0,
+            "total_rank": 0,
+            "selection": {
+              "best_val_auc": 0.8803056027164686,
+              "se": 0.05155045785749585,
+              "threshold": 0.8287551448589727,
+              "n_boot": 500,
+              "n_candidates": 29,
+              "eligible": 29
+            }
+          }
+        }
+      },
+      "elapsed_s": 136.9
+    }
+  },
+  "artifacts": {
+    "runs_csv": "runs.csv",
+    "predictions": "predictions/",
+    "curves": "curves/",
+    "ablations": "ablations/",
+    "summary": "summary.json",
+    "integrity": "integrity.json",
+    "arms": "arms/",
+    "m0_snapshot": "m0_snapshot/"
+  },
+  "notes": [
+    "results_v2/ is untouched; M0 archived metrics are reused only after the preprocessing-equivalence proof.",
+    "V3-A/V3-B cover all 125 splits; their fingerprints include the V3 source files and field dictionary.",
+    "Archived M0 runs stored test scores for fold 0 only; V3 arm scores are present for every split.",
+    "XGBoost/XGB_balanced keep their historical keys but are the HistGradientBoosting implementations; see model_display.",
+    "lam/tauw ablations: gmsc is recomputed under train-fold imputation; the other datasets are archived v2 rows and are marked by the protocol column."
+  ]
+}

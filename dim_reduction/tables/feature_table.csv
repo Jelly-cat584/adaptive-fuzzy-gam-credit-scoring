@@ -1,0 +1,90 @@
+dataset,label,d,feature,idx,type,B_freq,C_freq
+australian,Australian,14,A1,0,categorical,0,0
+australian,Australian,14,A2,1,continuous,0,6
+australian,Australian,14,A3,2,continuous,0,20
+australian,Australian,14,A4,3,categorical,0,0
+australian,Australian,14,A5,4,categorical,23,25
+australian,Australian,14,A6,5,categorical,0,0
+australian,Australian,14,A7,6,continuous,2,7
+australian,Australian,14,A8,7,categorical,25,22
+australian,Australian,14,A9,8,categorical,0,0
+australian,Australian,14,A10,9,continuous,25,0
+australian,Australian,14,A11,10,categorical,0,0
+australian,Australian,14,A12,11,categorical,0,0
+australian,Australian,14,A13,12,continuous,0,20
+australian,Australian,14,A14,13,continuous,25,0
+lending,Lending Club,12,credit.policy,0,categorical,0,4
+lending,Lending Club,12,int.rate,1,continuous,25,17
+lending,Lending Club,12,installment,2,continuous,0,7
+lending,Lending Club,12,log.annual.inc,3,continuous,10,11
+lending,Lending Club,12,dti,4,continuous,0,5
+lending,Lending Club,12,fico,5,continuous,0,17
+lending,Lending Club,12,days.with.cr.line,6,continuous,0,8
+lending,Lending Club,12,revol.bal,7,continuous,0,14
+lending,Lending Club,12,revol.util,8,continuous,0,17
+lending,Lending Club,12,inq.last.6mths,9,continuous,25,0
+lending,Lending Club,12,delinq.2yrs,10,continuous,25,0
+lending,Lending Club,12,pub.rec,11,continuous,15,0
+chinese,Chinese Personal Loan,30,total_loan,0,continuous,0,2
+chinese,Chinese Personal Loan,30,year_of_loan,1,categorical,0,0
+chinese,Chinese Personal Loan,30,interest,2,continuous,25,0
+chinese,Chinese Personal Loan,30,monthly_payment,3,continuous,0,3
+chinese,Chinese Personal Loan,30,house_exist,4,categorical,2,0
+chinese,Chinese Personal Loan,30,censor_status,5,categorical,0,0
+chinese,Chinese Personal Loan,30,use,6,categorical,0,0
+chinese,Chinese Personal Loan,30,post_code,7,categorical,0,25
+chinese,Chinese Personal Loan,30,region,8,categorical,0,0
+chinese,Chinese Personal Loan,30,debt_loan_ratio,9,continuous,1,0
+chinese,Chinese Personal Loan,30,del_in_18month,10,categorical,0,0
+chinese,Chinese Personal Loan,30,scoring_low,11,continuous,0,0
+chinese,Chinese Personal Loan,30,scoring_high,12,continuous,0,0
+chinese,Chinese Personal Loan,30,known_outstanding_loan,13,categorical,0,21
+chinese,Chinese Personal Loan,30,known_dero,14,categorical,0,0
+chinese,Chinese Personal Loan,30,pub_dero_bankrup,15,categorical,0,0
+chinese,Chinese Personal Loan,30,recircle_b,16,continuous,0,0
+chinese,Chinese Personal Loan,30,recircle_u,17,continuous,0,0
+chinese,Chinese Personal Loan,30,initial_list_status,18,categorical,0,0
+chinese,Chinese Personal Loan,30,app_type,19,categorical,19,0
+chinese,Chinese Personal Loan,30,title,20,categorical,0,4
+chinese,Chinese Personal Loan,30,policy_code,21,categorical,25,0
+chinese,Chinese Personal Loan,30,f0,22,categorical,0,0
+chinese,Chinese Personal Loan,30,f1,23,categorical,3,0
+chinese,Chinese Personal Loan,30,f2,24,categorical,0,20
+chinese,Chinese Personal Loan,30,f3,25,categorical,0,24
+chinese,Chinese Personal Loan,30,f4,26,categorical,0,1
+chinese,Chinese Personal Loan,30,early_return,27,categorical,0,0
+chinese,Chinese Personal Loan,30,early_return_amount,28,continuous,25,0
+chinese,Chinese Personal Loan,30,early_return_amount_3mon,29,continuous,0,0
+default,Default of Credit Card,23,LIMIT_BAL,0,continuous,0,13
+default,Default of Credit Card,23,SEX,1,categorical,25,0
+default,Default of Credit Card,23,EDUCATION,2,categorical,0,0
+default,Default of Credit Card,23,MARRIAGE,3,categorical,25,0
+default,Default of Credit Card,23,AGE,4,continuous,0,6
+default,Default of Credit Card,23,PAY_0,5,categorical,25,25
+default,Default of Credit Card,23,PAY_2,6,categorical,0,2
+default,Default of Credit Card,23,PAY_3,7,categorical,0,11
+default,Default of Credit Card,23,PAY_4,8,categorical,0,2
+default,Default of Credit Card,23,PAY_5,9,categorical,0,11
+default,Default of Credit Card,23,PAY_6,10,categorical,0,13
+default,Default of Credit Card,23,BILL_AMT1,11,continuous,0,1
+default,Default of Credit Card,23,BILL_AMT2,12,continuous,0,0
+default,Default of Credit Card,23,BILL_AMT3,13,continuous,0,1
+default,Default of Credit Card,23,BILL_AMT4,14,continuous,0,1
+default,Default of Credit Card,23,BILL_AMT5,15,continuous,0,2
+default,Default of Credit Card,23,BILL_AMT6,16,continuous,0,3
+default,Default of Credit Card,23,PAY_AMT1,17,continuous,0,0
+default,Default of Credit Card,23,PAY_AMT2,18,continuous,0,2
+default,Default of Credit Card,23,PAY_AMT3,19,continuous,0,6
+default,Default of Credit Card,23,PAY_AMT4,20,continuous,0,0
+default,Default of Credit Card,23,PAY_AMT5,21,continuous,0,1
+default,Default of Credit Card,23,PAY_AMT6,22,continuous,25,0
+gmsc,Give Me Some Credit,10,RevolvingUtilizationOfUnsecuredLines,0,continuous,25,20
+gmsc,Give Me Some Credit,10,age,1,continuous,0,8
+gmsc,Give Me Some Credit,10,NumberOfTime30-59DaysPastDueNotWorse,2,continuous,25,4
+gmsc,Give Me Some Credit,10,DebtRatio,3,continuous,0,22
+gmsc,Give Me Some Credit,10,MonthlyIncome,4,continuous,0,23
+gmsc,Give Me Some Credit,10,NumberOfOpenCreditLinesAndLoans,5,continuous,0,8
+gmsc,Give Me Some Credit,10,NumberOfTimes90DaysLate,6,continuous,25,0
+gmsc,Give Me Some Credit,10,NumberRealEstateLoansOrLines,7,continuous,0,7
+gmsc,Give Me Some Credit,10,NumberOfTime60-89DaysPastDueNotWorse,8,continuous,25,4
+gmsc,Give Me Some Credit,10,NumberOfDependents,9,continuous,0,4

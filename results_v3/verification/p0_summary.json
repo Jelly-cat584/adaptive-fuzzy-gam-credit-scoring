@@ -1,0 +1,13 @@
+{
+  "timestamp": "2026-12-10T11:33:53",
+  "pass": true,
+  "preprocessing": true,
+  "resume": true,
+  "integrity_gate": true,
+  "elapsed_s": 344.9,
+  "reports": {
+    "preprocessing": "results_v3/verification/preprocessing_equivalence.json",
+    "resume": "results_v3/verification/resume_test.json",
+    "integrity": "results_v3/verification/integrity_test.json"
+  }
+}

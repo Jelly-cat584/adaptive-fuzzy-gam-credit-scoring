@@ -1,0 +1,57 @@
+{
+  "pass": true,
+  "timestamp": "2026-12-10T11:28:20",
+  "tests": {
+    "reference_run": {
+      "pass": true,
+      "returncode": 0,
+      "elapsed_s": 55.7,
+      "auc_mismatches": []
+    },
+    "interruption_resume": {
+      "pass": true,
+      "interrupted_returncode": 3,
+      "checkpoints_after_interrupt": 1,
+      "resume_returncode": 0,
+      "checkpoints_after_resume": 2,
+      "results_equal_to_reference": true
+    },
+    "skip_completed": {
+      "pass": true,
+      "returncode": 0,
+      "checkpoint_mtime_unchanged": true,
+      "stdout_tail": ", 0], [2, 1], [2, 2], [2, 3], [2, 4], [3, 0], [3, 1], [3, 2], [3, 3], [3, 4], [4, 0], [4, 1], [4, 2], [4, 3], [4, 4]], 'errors': [], 'assembled': 'D:\\\\AI\\\\clawsgo\\\\project-20261206-1\\\\results_v3\\\\verification\\\\_p0_resume_interrupt\\\\main_australian_v3.pkl', 'timestamp': '2026-12-10T03:30:16+00:00'}]\n"
+    },
+    "missing_checkpoint": {
+      "pass": true,
+      "returncode": 0,
+      "recomputed_fold1": true,
+      "fold0_untouched": true
+    },
+    "stale_fingerprint": {
+      "pass": true,
+      "returncode": 0,
+      "digest_restored": true
+    },
+    "corrupt_checkpoint": {
+      "pass": true,
+      "returncode": 0
+    },
+    "error_retry": {
+      "pass": true,
+      "returncode": 0,
+      "status": "ok",
+      "attempts": 2
+    },
+    "ablation_resume_equivalence": {
+      "pass": true,
+      "interrupted_returncode": 3,
+      "checkpoints_after_interrupt": 2,
+      "resume_returncode": 0,
+      "checkpoints_after_resume": 6,
+      "v2_auc_mismatches": []
+    }
+  },
+  "issues": [],
+  "elapsed_s": 327.6
+}
